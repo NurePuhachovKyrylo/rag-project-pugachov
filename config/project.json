@@ -1,0 +1,12 @@
+{
+  "project_name": "CityGuide RAG",
+  "language": "en",
+  "dataset": {"repository": "wikimedia/wikipedia", "configuration": "20231101.simple", "split": "train", "target_documents": 600, "topic": "cities and urban settlements"},
+  "chunking": {"size_words": 250, "overlap_words": 40, "min_document_chars": 100},
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "vector_store": "chroma",
+  "generation_model": "qwen2.5:3b",
+  "sparse_search": "BM25",
+  "fusion": {"method": "RRF", "k": 60},
+  "context_top_k": 5
+}

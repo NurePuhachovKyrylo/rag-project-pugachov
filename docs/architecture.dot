@@ -1,0 +1,20 @@
+digraph RAG {
+ graph [rankdir=TB, bgcolor="white", pad=0.12, nodesep=0.25, ranksep=0.34, fontname="DejaVu Sans", fontsize=12];
+ node [shape=box, style="rounded,filled", fillcolor="#f0f4f8", color="#42566a", fontname="DejaVu Sans", fontsize=11, margin="0.13,0.09"];
+ edge [color="#42566a", fontname="DejaVu Sans", fontsize=9, arrowsize=0.7];
+ corpus [label="Simple English Wikipedia\nКорпус статей"];
+ ingest [label="Пайплайн прийому даних\nВідбір, очищення, чанкування"];
+ embed [label="Модель ембедингів\nall-MiniLM-L6-v2"];
+ index [label="Векторний індекс\nChromaDB"];
+ sparse [label="Текстовий індекс\nBM25"];
+ user [label="Користувач / CLI", fillcolor="#e2edf4"];
+ query [label="Ембединг запиту"];
+ retriever [label="Гібридний ретривер\nDense + BM25 + RRF"];
+ gen [label="Генерація відповіді\nOllama / Qwen 2.5 3B"];
+ validate [label="Валідація цитат\nта обробка відмов"];
+ answer [label="Відповідь із джерелами", fillcolor="#e2edf4"];
+ corpus -> ingest; ingest -> embed; embed -> index; ingest -> sparse;
+ user -> query; query -> retriever; user -> retriever [label="текст запиту"];
+ index -> retriever; sparse -> retriever; retriever -> gen [label="3–5 чанків"]; gen -> validate; validate -> answer;
+ {rank=same; corpus; user}; {rank=same; embed; query; sparse}; {rank=same; index;};
+}
