@@ -1,0 +1,120 @@
+{
+  "repository": "wikimedia/wikipedia",
+  "configuration": "20231101.simple",
+  "split": "train",
+  "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+  "source_url": "https://huggingface.co/datasets/wikimedia/wikipedia",
+  "license": "CC BY-SA 3.0 / GFDL (dataset card); Wikimedia text reuse terms apply",
+  "scanned_articles": 8723,
+  "documents_before_cleaning": 602,
+  "documents_after_cleaning": 600,
+  "removed_short_documents": 2,
+  "chunk_count": 1246,
+  "average_chunk_words": 184.72,
+  "min_chunk_words": 19,
+  "max_chunk_words": 250,
+  "chunk_size_words": 250,
+  "overlap_words": 40,
+  "min_document_chars": 100,
+  "top_20_words": [
+    {
+      "word": "the",
+      "count": 16690
+    },
+    {
+      "word": "of",
+      "count": 7962
+    },
+    {
+      "word": "in",
+      "count": 7259
+    },
+    {
+      "word": "and",
+      "count": 5472
+    },
+    {
+      "word": "is",
+      "count": 4744
+    },
+    {
+      "word": "a",
+      "count": 3609
+    },
+    {
+      "word": "city",
+      "count": 3002
+    },
+    {
+      "word": "to",
+      "count": 2565
+    },
+    {
+      "word": "it",
+      "count": 2366
+    },
+    {
+      "word": "was",
+      "count": 2120
+    },
+    {
+      "word": "are",
+      "count": 1250
+    },
+    {
+      "word": "has",
+      "count": 1236
+    },
+    {
+      "word": "people",
+      "count": 1144
+    },
+    {
+      "word": "for",
+      "count": 1072
+    },
+    {
+      "word": "as",
+      "count": 1036
+    },
+    {
+      "word": "from",
+      "count": 1017
+    },
+    {
+      "word": "on",
+      "count": 965
+    },
+    {
+      "word": "by",
+      "count": 964
+    },
+    {
+      "word": "there",
+      "count": 863
+    },
+    {
+      "word": "with",
+      "count": 825
+    }
+  ],
+  "sample_seed": 42,
+  "sample_doc_ids": [
+    "simple-7152",
+    "simple-3015",
+    "simple-14395",
+    "simple-11702",
+    "simple-11332",
+    "simple-8019",
+    "simple-6533",
+    "simple-27070",
+    "simple-5659",
+    "simple-20190"
+  ],
+  "datasets_version": "4.8.5",
+  "file_sizes_bytes": {
+    "raw.jsonl": 1405796,
+    "cleaned.jsonl": 1375934,
+    "chunks.jsonl": 1780870
+  }
+}
