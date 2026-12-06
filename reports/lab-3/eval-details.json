@@ -1,0 +1,5647 @@
+{
+  "trials": [
+    {
+      "ef_search": 20,
+      "queries": 20,
+      "hits_at_5": 19,
+      "hits_at_10": 19,
+      "recall_at_5": 0.95,
+      "recall_at_10": 0.95,
+      "query_seconds_total": 0.012652100000195787,
+      "details": [
+        {
+          "query_id": "Q01",
+          "query": "Which city hosted both the 2008 Summer Olympics and the 2022 Winter Olympics?",
+          "expected_chunk_id": "simple-89-0000",
+          "rank": 5,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-4467-0005",
+              "title": "Paris",
+              "score": 0.5522025227546692
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-11262-0000",
+              "title": "Turin",
+              "score": 0.4085467457771301
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-474-0002",
+              "title": "Montreal",
+              "score": 0.40779149532318115
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-2965-0007",
+              "title": "Moscow",
+              "score": 0.4031141996383667
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-89-0000",
+              "title": "Beijing",
+              "score": 0.3964582681655884
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-24281-0004",
+              "title": "Rabat",
+              "score": 0.3947010636329651
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-2965-0001",
+              "title": "Moscow",
+              "score": 0.39260971546173096
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-11185-0002",
+              "title": "Mexico City",
+              "score": 0.3828181028366089
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-5259-0004",
+              "title": "Barcelona",
+              "score": 0.38116586208343506
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-4740-0002",
+              "title": "Melbourne",
+              "score": 0.37247300148010254
+            }
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "query": "What was the Roman name of Colchester?",
+          "expected_chunk_id": "simple-122-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-122-0000",
+              "title": "Colchester",
+              "score": 0.7244565486907959
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-9645-0001",
+              "title": "Canterbury",
+              "score": 0.5092078447341919
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-2875-0001",
+              "title": "Rome",
+              "score": 0.47685497999191284
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-2875-0000",
+              "title": "Rome",
+              "score": 0.44484758377075195
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-9307-0001",
+              "title": "Istanbul",
+              "score": 0.41425782442092896
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-122-0001",
+              "title": "Colchester",
+              "score": 0.4023247957229614
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-17772-0000",
+              "title": "Exeter",
+              "score": 0.39984846115112305
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-24298-0001",
+              "title": "Ancient Rome",
+              "score": 0.38902580738067627
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-2875-0003",
+              "title": "Rome",
+              "score": 0.38873547315597534
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-14875-0000",
+              "title": "Constantinople",
+              "score": 0.38361525535583496
+            }
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "query": "Which river separates northern and southern Dublin?",
+          "expected_chunk_id": "simple-186-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-186-0000",
+              "title": "Dublin",
+              "score": 0.5091270804405212
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-8561-0000",
+              "title": "Belfast",
+              "score": 0.5009170770645142
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-14739-0000",
+              "title": "Londonderry",
+              "score": 0.41702210903167725
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-21243-0000",
+              "title": "Isle of Man",
+              "score": 0.3582814335823059
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-24148-0000",
+              "title": "Newbridge, County Kildare",
+              "score": 0.35287487506866455
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-7282-0002",
+              "title": "Glasgow",
+              "score": 0.34700560569763184
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-7295-0000",
+              "title": "Dundee",
+              "score": 0.325097918510437
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-21243-0001",
+              "title": "Isle of Man",
+              "score": 0.31929242610931396
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-4864-0000",
+              "title": "Edinburgh",
+              "score": 0.30662596225738525
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-26092-0008",
+              "title": "Sunderland",
+              "score": 0.3049367666244507
+            }
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "query": "On which Hawaiian island is Honolulu located?",
+          "expected_chunk_id": "simple-333-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-333-0000",
+              "title": "Honolulu",
+              "score": 0.6389650702476501
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-7510-0000",
+              "title": "Tahiti",
+              "score": 0.4677388668060303
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-12442-0000",
+              "title": "Auckland",
+              "score": 0.42105889320373535
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-5770-0000",
+              "title": "Wellington",
+              "score": 0.4129418134689331
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-15190-0000",
+              "title": "Reykjavík",
+              "score": 0.41027748584747314
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-6684-0000",
+              "title": "Osaka",
+              "score": 0.37311387062072754
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-11702-0000",
+              "title": "Tallinn",
+              "score": 0.33706575632095337
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-18636-0000",
+              "title": "Juneau, Alaska",
+              "score": 0.33564621210098267
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-24149-0000",
+              "title": "Anaheim, California",
+              "score": 0.33197611570358276
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-9180-0000",
+              "title": "Santa Monica, California",
+              "score": 0.3253721594810486
+            }
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "query": "What attracts tourists to Las Vegas?",
+          "expected_chunk_id": "simple-432-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-432-0000",
+              "title": "Las Vegas",
+              "score": 0.5664262175559998
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-432-0001",
+              "title": "Las Vegas",
+              "score": 0.5172967910766602
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-3015-0004",
+              "title": "Los Angeles",
+              "score": 0.4700433611869812
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-473-0005",
+              "title": "Madrid",
+              "score": 0.4484565258026123
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-9180-0000",
+              "title": "Santa Monica, California",
+              "score": 0.38699352741241455
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-20187-0001",
+              "title": "Las Palmas de Gran Canaria",
+              "score": 0.37287890911102295
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-3015-0000",
+              "title": "Los Angeles",
+              "score": 0.35956501960754395
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-5259-0004",
+              "title": "Barcelona",
+              "score": 0.3586196303367615
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-5198-0002",
+              "title": "Venice",
+              "score": 0.35286056995391846
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-3015-0005",
+              "title": "Los Angeles",
+              "score": 0.34995877742767334
+            }
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "query": "What name did the Romans give the settlement that became London?",
+          "expected_chunk_id": "simple-460-0000",
+          "rank": 4,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-460-0001",
+              "title": "London",
+              "score": 0.6711603999137878
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-9645-0001",
+              "title": "Canterbury",
+              "score": 0.5726111531257629
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-460-0004",
+              "title": "London",
+              "score": 0.5328250527381897
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-460-0000",
+              "title": "London",
+              "score": 0.4945528507232666
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-122-0000",
+              "title": "Colchester",
+              "score": 0.48177510499954224
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-2875-0001",
+              "title": "Rome",
+              "score": 0.4679960608482361
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-7342-0000",
+              "title": "York",
+              "score": 0.46076756715774536
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-9307-0001",
+              "title": "Istanbul",
+              "score": 0.44867241382598877
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-460-0002",
+              "title": "London",
+              "score": 0.44190430641174316
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-24298-0001",
+              "title": "Ancient Rome",
+              "score": 0.43308573961257935
+            }
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "query": "At what elevation above sea level is Madrid located?",
+          "expected_chunk_id": "simple-473-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-473-0000",
+              "title": "Madrid",
+              "score": 0.46970194578170776
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-473-0003",
+              "title": "Madrid",
+              "score": 0.44305694103240967
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-473-0005",
+              "title": "Madrid",
+              "score": 0.4175446033477783
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-19171-0000",
+              "title": "Ceuta",
+              "score": 0.37361228466033936
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-20186-0000",
+              "title": "Málaga",
+              "score": 0.36080896854400635
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-20280-0000",
+              "title": "Cádiz",
+              "score": 0.3553650379180908
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-5259-0000",
+              "title": "Barcelona",
+              "score": 0.3514555096626282
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-20281-0000",
+              "title": "Mérida, Spain",
+              "score": 0.35059696435928345
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-11185-0001",
+              "title": "Mexico City",
+              "score": 0.3382847309112549
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-473-0002",
+              "title": "Madrid",
+              "score": 0.3364642858505249
+            }
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "query": "What river flows through Cologne?",
+          "expected_chunk_id": "simple-2878-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-2878-0000",
+              "title": "Cologne",
+              "score": 0.5348221659660339
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-2878-0001",
+              "title": "Cologne",
+              "score": 0.4412970542907715
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-14823-0000",
+              "title": "Wetzlar",
+              "score": 0.3524671792984009
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-26092-0008",
+              "title": "Sunderland",
+              "score": 0.34294426441192627
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-9414-0000",
+              "title": "Erfurt",
+              "score": 0.32748162746429443
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-10328-0000",
+              "title": "Düsseldorf",
+              "score": 0.3229343295097351
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-2922-0003",
+              "title": "Berlin",
+              "score": 0.3220939636230469
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-27049-0000",
+              "title": "Leverkusen",
+              "score": 0.3179587125778198
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-7805-0001",
+              "title": "Rio de Janeiro",
+              "score": 0.31645840406417847
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-8524-0001",
+              "title": "Dresden",
+              "score": 0.30743181705474854
+            }
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "query": "What two rivers meet in the centre of Sheffield?",
+          "expected_chunk_id": "simple-3511-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-3511-0000",
+              "title": "Sheffield",
+              "score": 0.46345752477645874
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-3511-0001",
+              "title": "Sheffield",
+              "score": 0.45124077796936035
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-26092-0008",
+              "title": "Sunderland",
+              "score": 0.4354695677757263
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-11604-0001",
+              "title": "Liverpool",
+              "score": 0.39967262744903564
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-7282-0002",
+              "title": "Glasgow",
+              "score": 0.39947354793548584
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-28301-0002",
+              "title": "Leeds",
+              "score": 0.39420759677886963
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-28301-0001",
+              "title": "Leeds",
+              "score": 0.38112109899520874
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-5179-0001",
+              "title": "Cardiff",
+              "score": 0.3746211528778076
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-11604-0002",
+              "title": "Liverpool",
+              "score": 0.36962997913360596
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-6416-0001",
+              "title": "Birmingham",
+              "score": 0.368769109249115
+            }
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "query": "Which river runs through Warsaw?",
+          "expected_chunk_id": "simple-4370-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-4370-0000",
+              "title": "Warsaw",
+              "score": 0.5607540011405945
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-21583-0000",
+              "title": "Szczecin",
+              "score": 0.5019945502281189
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-27417-0000",
+              "title": "Bydgoszcz",
+              "score": 0.49259018898010254
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-16321-0000",
+              "title": "Gliwice",
+              "score": 0.45738285779953003
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-18306-0000",
+              "title": "Gdańsk",
+              "score": 0.45737284421920776
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-26784-0000",
+              "title": "Katowice",
+              "score": 0.447137713432312
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-22118-0000",
+              "title": "Łódź",
+              "score": 0.43499112129211426
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-10847-0000",
+              "title": "Wrocław",
+              "score": 0.43171942234039307
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-23946-0000",
+              "title": "Rzeszów",
+              "score": 0.41634511947631836
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-22088-0000",
+              "title": "Czestochowa",
+              "score": 0.407368540763855
+            }
+          ]
+        },
+        {
+          "query_id": "Q11",
+          "query": "When did Cardiff become the capital of Wales?",
+          "expected_chunk_id": "simple-5179-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-5179-0000",
+              "title": "Cardiff",
+              "score": 0.6516999006271362
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-5179-0001",
+              "title": "Cardiff",
+              "score": 0.48563873767852783
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-18286-0000",
+              "title": "Newport, Wales",
+              "score": 0.4625929594039917
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-22883-0000",
+              "title": "Pyinmana",
+              "score": 0.37745487689971924
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-22882-0000",
+              "title": "Yangon",
+              "score": 0.37589895725250244
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-18657-0000",
+              "title": "Trenton, New Jersey",
+              "score": 0.3741570711135864
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-17705-0000",
+              "title": "Ludlow",
+              "score": 0.371141254901886
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-4597-0000",
+              "title": "Bristol",
+              "score": 0.3644150495529175
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-7323-0000",
+              "title": "County town",
+              "score": 0.35483598709106445
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-22882-0001",
+              "title": "Yangon",
+              "score": 0.35004574060440063
+            }
+          ]
+        },
+        {
+          "query_id": "Q12",
+          "query": "What does the Arabic name of Algiers mean?",
+          "expected_chunk_id": "simple-9610-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-9610-0000",
+              "title": "Algiers",
+              "score": 0.7098348736763
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-22060-0000",
+              "title": "Casablanca",
+              "score": 0.4796850085258484
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-7472-0003",
+              "title": "Tunisia",
+              "score": 0.468453049659729
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-21926-0000",
+              "title": "Al Ain",
+              "score": 0.4523559808731079
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-7620-0000",
+              "title": "Baghdad",
+              "score": 0.41824913024902344
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-10985-0000",
+              "title": "Cairo",
+              "score": 0.4129505157470703
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-7472-0001",
+              "title": "Tunisia",
+              "score": 0.4127706289291382
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-24281-0001",
+              "title": "Rabat",
+              "score": 0.39241987466812134
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-7472-0000",
+              "title": "Tunisia",
+              "score": 0.38936519622802734
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-11074-0000",
+              "title": "Alexandria",
+              "score": 0.37067580223083496
+            }
+          ]
+        },
+        {
+          "query_id": "Q13",
+          "query": "Which Great Lake is Chicago located beside?",
+          "expected_chunk_id": "simple-10193-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-10193-0000",
+              "title": "Chicago",
+              "score": 0.5160387754440308
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-10193-0008",
+              "title": "Chicago",
+              "score": 0.5075864791870117
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-10193-0002",
+              "title": "Chicago",
+              "score": 0.47264349460601807
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-10193-0005",
+              "title": "Chicago",
+              "score": 0.46708667278289795
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-10193-0010",
+              "title": "Chicago",
+              "score": 0.4191034436225891
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-10193-0007",
+              "title": "Chicago",
+              "score": 0.41008710861206055
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-24556-0000",
+              "title": "Milwaukee",
+              "score": 0.4094102382659912
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-18967-0000",
+              "title": "Peoria, Illinois",
+              "score": 0.4071929454803467
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-17333-0003",
+              "title": "Philadelphia",
+              "score": 0.4046700596809387
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-10193-0001",
+              "title": "Chicago",
+              "score": 0.39298510551452637
+            }
+          ]
+        },
+        {
+          "query_id": "Q14",
+          "query": "Which ski resort is near Grevena in the Pindos mountains?",
+          "expected_chunk_id": "simple-11332-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-11332-0000",
+              "title": "Grevena",
+              "score": 0.6111847758293152
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-5949-0000",
+              "title": "Sapporo",
+              "score": 0.33800995349884033
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-4702-0001",
+              "title": "Victoria, British Columbia",
+              "score": 0.3087078332901001
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-19541-0000",
+              "title": "Cusco Region",
+              "score": 0.30449897050857544
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-8011-0000",
+              "title": "Traverse City, Michigan",
+              "score": 0.30374109745025635
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-20542-0000",
+              "title": "Santa Cruz de Tenerife",
+              "score": 0.30096322298049927
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-11308-0000",
+              "title": "Argos",
+              "score": 0.298157274723053
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-5950-0000",
+              "title": "Hokkaidō Prefecture",
+              "score": 0.2932150363922119
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-21418-0000",
+              "title": "Bern",
+              "score": 0.2917299270629883
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-7282-0002",
+              "title": "Glasgow",
+              "score": 0.2913355231285095
+            }
+          ]
+        },
+        {
+          "query_id": "Q15",
+          "query": "Which part of Tallinn is a UNESCO World Heritage Site?",
+          "expected_chunk_id": "simple-11702-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-11702-0000",
+              "title": "Tallinn",
+              "score": 0.6172935962677002
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-11702-0001",
+              "title": "Tallinn",
+              "score": 0.5471424460411072
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-11612-0001",
+              "title": "Vilnius",
+              "score": 0.4807668924331665
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-8046-0000",
+              "title": "Riga",
+              "score": 0.4385244846343994
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-3989-0000",
+              "title": "Stockholm",
+              "score": 0.4075934886932373
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-3989-0001",
+              "title": "Stockholm",
+              "score": 0.38166260719299316
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-11314-0002",
+              "title": "Thessaloniki",
+              "score": 0.3812147378921509
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-18270-0000",
+              "title": "Tyresta National Park",
+              "score": 0.36749303340911865
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-27417-0000",
+              "title": "Bydgoszcz",
+              "score": 0.36136436462402344
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-7764-0002",
+              "title": "Helsinki",
+              "score": 0.36123591661453247
+            }
+          ]
+        },
+        {
+          "query_id": "Q16",
+          "query": "Which American president gave Monrovia its name?",
+          "expected_chunk_id": "simple-12396-0000",
+          "rank": null,
+          "hit_at_5": false,
+          "hit_at_10": false,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-9529-0004",
+              "title": "July 26",
+              "score": 0.3934500217437744
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-7172-0001",
+              "title": "Washington, D.C.",
+              "score": 0.3410834074020386
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-7172-0000",
+              "title": "Washington, D.C.",
+              "score": 0.321419894695282
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-7828-0007",
+              "title": "January 9",
+              "score": 0.30752938985824585
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-20425-0000",
+              "title": "Tampico",
+              "score": 0.3015371561050415
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-9529-0002",
+              "title": "July 26",
+              "score": 0.2883719205856323
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-9529-0010",
+              "title": "July 26",
+              "score": 0.28336501121520996
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-16536-0001",
+              "title": "Baltimore",
+              "score": 0.27555209398269653
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-7472-0002",
+              "title": "Tunisia",
+              "score": 0.2741537094116211
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-10090-0010",
+              "title": "November 27",
+              "score": 0.26199012994766235
+            }
+          ]
+        },
+        {
+          "query_id": "Q17",
+          "query": "Why is Miami called the Magic City?",
+          "expected_chunk_id": "simple-15017-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-15017-0000",
+              "title": "Miami",
+              "score": 0.5910758972167969
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-11246-0001",
+              "title": "Orlando, Florida",
+              "score": 0.4785284399986267
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-15017-0001",
+              "title": "Miami",
+              "score": 0.43868082761764526
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-15017-0002",
+              "title": "Miami",
+              "score": 0.42613816261291504
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-21230-0000",
+              "title": "Dallas",
+              "score": 0.3974642753601074
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-11246-0000",
+              "title": "Orlando, Florida",
+              "score": 0.3736642599105835
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-24112-0000",
+              "title": "Winter Springs, Florida",
+              "score": 0.36189669370651245
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-23948-0000",
+              "title": "Houston",
+              "score": 0.3494248390197754
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-14382-0001",
+              "title": "Cleveland",
+              "score": 0.3330090045928955
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-29119-0000",
+              "title": "Colima, Colima",
+              "score": 0.33299410343170166
+            }
+          ]
+        },
+        {
+          "query_id": "Q18",
+          "query": "During what years was Philadelphia the capital of the United States?",
+          "expected_chunk_id": "simple-17333-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-17333-0000",
+              "title": "Philadelphia",
+              "score": 0.6915810704231262
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-17333-0001",
+              "title": "Philadelphia",
+              "score": 0.5594067573547363
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-17333-0016",
+              "title": "Philadelphia",
+              "score": 0.4631572961807251
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-17333-0007",
+              "title": "Philadelphia",
+              "score": 0.4453306198120117
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-17333-0002",
+              "title": "Philadelphia",
+              "score": 0.43632662296295166
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-18876-0000",
+              "title": "Harrisburg, Pennsylvania",
+              "score": 0.42227351665496826
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-18639-0000",
+              "title": "Hartford, Connecticut",
+              "score": 0.4017243981361389
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-18639-0009",
+              "title": "Hartford, Connecticut",
+              "score": 0.40129411220550537
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-16536-0001",
+              "title": "Baltimore",
+              "score": 0.3943708539009094
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-7172-0001",
+              "title": "Washington, D.C.",
+              "score": 0.39096957445144653
+            }
+          ]
+        },
+        {
+          "query_id": "Q19",
+          "query": "Which river is Hanoi situated next to?",
+          "expected_chunk_id": "simple-22439-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-22439-0000",
+              "title": "Hanoi",
+              "score": 0.6571974754333496
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-10012-0005",
+              "title": "Ho Chi Minh City",
+              "score": 0.49723803997039795
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-10012-0002",
+              "title": "Ho Chi Minh City",
+              "score": 0.49639779329299927
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-10012-0001",
+              "title": "Ho Chi Minh City",
+              "score": 0.4830731749534607
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-10012-0000",
+              "title": "Ho Chi Minh City",
+              "score": 0.47922301292419434
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-5113-0000",
+              "title": "Chennai",
+              "score": 0.3984924554824829
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-9517-0000",
+              "title": "Seoul",
+              "score": 0.37279361486434937
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-11309-0000",
+              "title": "Sparta",
+              "score": 0.357646107673645
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-10012-0004",
+              "title": "Ho Chi Minh City",
+              "score": 0.35145413875579834
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-27439-0000",
+              "title": "Vientiane",
+              "score": 0.3307383060455322
+            }
+          ]
+        },
+        {
+          "query_id": "Q20",
+          "query": "At the mouth of which river is Rabat located?",
+          "expected_chunk_id": "simple-24281-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-24281-0000",
+              "title": "Rabat",
+              "score": 0.663711428642273
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-24281-0004",
+              "title": "Rabat",
+              "score": 0.5076891183853149
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-24281-0001",
+              "title": "Rabat",
+              "score": 0.3772861957550049
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-18637-0002",
+              "title": "Phoenix, Arizona",
+              "score": 0.3703317642211914
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-21558-0000",
+              "title": "Coimbatore",
+              "score": 0.34324371814727783
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-17439-0000",
+              "title": "Mysore",
+              "score": 0.3311058282852173
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-14443-0000",
+              "title": "Romford",
+              "score": 0.31743478775024414
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-21613-0002",
+              "title": "Hyderabad, India",
+              "score": 0.31448620557785034
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-21613-0004",
+              "title": "Hyderabad, India",
+              "score": 0.3108311891555786
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-12830-0001",
+              "title": "Maceió",
+              "score": 0.2999722361564636
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ef_search": 50,
+      "queries": 20,
+      "hits_at_5": 19,
+      "hits_at_10": 19,
+      "recall_at_5": 0.95,
+      "recall_at_10": 0.95,
+      "query_seconds_total": 0.012194700000691228,
+      "details": [
+        {
+          "query_id": "Q01",
+          "query": "Which city hosted both the 2008 Summer Olympics and the 2022 Winter Olympics?",
+          "expected_chunk_id": "simple-89-0000",
+          "rank": 5,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-4467-0005",
+              "title": "Paris",
+              "score": 0.5522025227546692
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-11262-0000",
+              "title": "Turin",
+              "score": 0.4085467457771301
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-474-0002",
+              "title": "Montreal",
+              "score": 0.40779149532318115
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-2965-0007",
+              "title": "Moscow",
+              "score": 0.4031141996383667
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-89-0000",
+              "title": "Beijing",
+              "score": 0.3964582681655884
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-24281-0004",
+              "title": "Rabat",
+              "score": 0.3947010636329651
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-2965-0001",
+              "title": "Moscow",
+              "score": 0.39260971546173096
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-11185-0002",
+              "title": "Mexico City",
+              "score": 0.3828181028366089
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-5259-0004",
+              "title": "Barcelona",
+              "score": 0.38116586208343506
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-4740-0002",
+              "title": "Melbourne",
+              "score": 0.37247300148010254
+            }
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "query": "What was the Roman name of Colchester?",
+          "expected_chunk_id": "simple-122-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-122-0000",
+              "title": "Colchester",
+              "score": 0.7244565486907959
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-9645-0001",
+              "title": "Canterbury",
+              "score": 0.5092078447341919
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-2875-0001",
+              "title": "Rome",
+              "score": 0.47685497999191284
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-2875-0000",
+              "title": "Rome",
+              "score": 0.44484758377075195
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-9307-0001",
+              "title": "Istanbul",
+              "score": 0.41425782442092896
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-122-0001",
+              "title": "Colchester",
+              "score": 0.4023247957229614
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-17772-0000",
+              "title": "Exeter",
+              "score": 0.39984846115112305
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-24298-0001",
+              "title": "Ancient Rome",
+              "score": 0.38902580738067627
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-2875-0003",
+              "title": "Rome",
+              "score": 0.38873547315597534
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-14875-0000",
+              "title": "Constantinople",
+              "score": 0.38361525535583496
+            }
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "query": "Which river separates northern and southern Dublin?",
+          "expected_chunk_id": "simple-186-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-186-0000",
+              "title": "Dublin",
+              "score": 0.5091270804405212
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-8561-0000",
+              "title": "Belfast",
+              "score": 0.5009170770645142
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-14739-0000",
+              "title": "Londonderry",
+              "score": 0.41702210903167725
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-21243-0000",
+              "title": "Isle of Man",
+              "score": 0.3582814335823059
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-24148-0000",
+              "title": "Newbridge, County Kildare",
+              "score": 0.35287487506866455
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-7282-0002",
+              "title": "Glasgow",
+              "score": 0.34700560569763184
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-7295-0000",
+              "title": "Dundee",
+              "score": 0.325097918510437
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-21243-0001",
+              "title": "Isle of Man",
+              "score": 0.31929242610931396
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-4864-0000",
+              "title": "Edinburgh",
+              "score": 0.30662596225738525
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-26092-0008",
+              "title": "Sunderland",
+              "score": 0.3049367666244507
+            }
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "query": "On which Hawaiian island is Honolulu located?",
+          "expected_chunk_id": "simple-333-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-333-0000",
+              "title": "Honolulu",
+              "score": 0.6389650702476501
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-7510-0000",
+              "title": "Tahiti",
+              "score": 0.4677388668060303
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-12442-0000",
+              "title": "Auckland",
+              "score": 0.42105889320373535
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-5770-0000",
+              "title": "Wellington",
+              "score": 0.4129418134689331
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-15190-0000",
+              "title": "Reykjavík",
+              "score": 0.41027748584747314
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-6684-0000",
+              "title": "Osaka",
+              "score": 0.37311387062072754
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-11702-0000",
+              "title": "Tallinn",
+              "score": 0.33706575632095337
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-18636-0000",
+              "title": "Juneau, Alaska",
+              "score": 0.33564621210098267
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-24149-0000",
+              "title": "Anaheim, California",
+              "score": 0.33197611570358276
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-9180-0000",
+              "title": "Santa Monica, California",
+              "score": 0.3253721594810486
+            }
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "query": "What attracts tourists to Las Vegas?",
+          "expected_chunk_id": "simple-432-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-432-0000",
+              "title": "Las Vegas",
+              "score": 0.5664262175559998
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-432-0001",
+              "title": "Las Vegas",
+              "score": 0.5172967910766602
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-3015-0004",
+              "title": "Los Angeles",
+              "score": 0.4700433611869812
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-473-0005",
+              "title": "Madrid",
+              "score": 0.4484565258026123
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-9180-0000",
+              "title": "Santa Monica, California",
+              "score": 0.38699352741241455
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-20187-0001",
+              "title": "Las Palmas de Gran Canaria",
+              "score": 0.37287890911102295
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-3015-0000",
+              "title": "Los Angeles",
+              "score": 0.35956501960754395
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-5259-0004",
+              "title": "Barcelona",
+              "score": 0.3586196303367615
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-5198-0002",
+              "title": "Venice",
+              "score": 0.35286056995391846
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-3015-0005",
+              "title": "Los Angeles",
+              "score": 0.34995877742767334
+            }
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "query": "What name did the Romans give the settlement that became London?",
+          "expected_chunk_id": "simple-460-0000",
+          "rank": 4,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-460-0001",
+              "title": "London",
+              "score": 0.6711603999137878
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-9645-0001",
+              "title": "Canterbury",
+              "score": 0.5726111531257629
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-460-0004",
+              "title": "London",
+              "score": 0.5328250527381897
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-460-0000",
+              "title": "London",
+              "score": 0.4945528507232666
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-122-0000",
+              "title": "Colchester",
+              "score": 0.48177510499954224
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-2875-0001",
+              "title": "Rome",
+              "score": 0.4679960608482361
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-7342-0000",
+              "title": "York",
+              "score": 0.46076756715774536
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-9307-0001",
+              "title": "Istanbul",
+              "score": 0.44867241382598877
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-460-0002",
+              "title": "London",
+              "score": 0.44190430641174316
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-24298-0001",
+              "title": "Ancient Rome",
+              "score": 0.43308573961257935
+            }
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "query": "At what elevation above sea level is Madrid located?",
+          "expected_chunk_id": "simple-473-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-473-0000",
+              "title": "Madrid",
+              "score": 0.46970194578170776
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-473-0003",
+              "title": "Madrid",
+              "score": 0.44305694103240967
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-473-0005",
+              "title": "Madrid",
+              "score": 0.4175446033477783
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-19171-0000",
+              "title": "Ceuta",
+              "score": 0.37361228466033936
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-20186-0000",
+              "title": "Málaga",
+              "score": 0.36080896854400635
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-20280-0000",
+              "title": "Cádiz",
+              "score": 0.3553650379180908
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-5259-0000",
+              "title": "Barcelona",
+              "score": 0.3514555096626282
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-20281-0000",
+              "title": "Mérida, Spain",
+              "score": 0.35059696435928345
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-11185-0001",
+              "title": "Mexico City",
+              "score": 0.3382847309112549
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-473-0002",
+              "title": "Madrid",
+              "score": 0.3364642858505249
+            }
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "query": "What river flows through Cologne?",
+          "expected_chunk_id": "simple-2878-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-2878-0000",
+              "title": "Cologne",
+              "score": 0.5348221659660339
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-2878-0001",
+              "title": "Cologne",
+              "score": 0.4412970542907715
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-14823-0000",
+              "title": "Wetzlar",
+              "score": 0.3524671792984009
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-26092-0008",
+              "title": "Sunderland",
+              "score": 0.34294426441192627
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-9414-0000",
+              "title": "Erfurt",
+              "score": 0.32748162746429443
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-10328-0000",
+              "title": "Düsseldorf",
+              "score": 0.3229343295097351
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-2922-0003",
+              "title": "Berlin",
+              "score": 0.3220939636230469
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-27049-0000",
+              "title": "Leverkusen",
+              "score": 0.3179587125778198
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-7805-0001",
+              "title": "Rio de Janeiro",
+              "score": 0.31645840406417847
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-8524-0001",
+              "title": "Dresden",
+              "score": 0.30743181705474854
+            }
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "query": "What two rivers meet in the centre of Sheffield?",
+          "expected_chunk_id": "simple-3511-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-3511-0000",
+              "title": "Sheffield",
+              "score": 0.46345752477645874
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-3511-0001",
+              "title": "Sheffield",
+              "score": 0.45124077796936035
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-26092-0008",
+              "title": "Sunderland",
+              "score": 0.4354695677757263
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-11604-0001",
+              "title": "Liverpool",
+              "score": 0.39967262744903564
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-7282-0002",
+              "title": "Glasgow",
+              "score": 0.39947354793548584
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-28301-0002",
+              "title": "Leeds",
+              "score": 0.39420759677886963
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-28301-0001",
+              "title": "Leeds",
+              "score": 0.38112109899520874
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-5179-0001",
+              "title": "Cardiff",
+              "score": 0.3746211528778076
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-11604-0002",
+              "title": "Liverpool",
+              "score": 0.36962997913360596
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-6416-0001",
+              "title": "Birmingham",
+              "score": 0.368769109249115
+            }
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "query": "Which river runs through Warsaw?",
+          "expected_chunk_id": "simple-4370-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-4370-0000",
+              "title": "Warsaw",
+              "score": 0.5607540011405945
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-21583-0000",
+              "title": "Szczecin",
+              "score": 0.5019945502281189
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-27417-0000",
+              "title": "Bydgoszcz",
+              "score": 0.49259018898010254
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-16321-0000",
+              "title": "Gliwice",
+              "score": 0.45738285779953003
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-18306-0000",
+              "title": "Gdańsk",
+              "score": 0.45737284421920776
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-26784-0000",
+              "title": "Katowice",
+              "score": 0.447137713432312
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-22118-0000",
+              "title": "Łódź",
+              "score": 0.43499112129211426
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-10847-0000",
+              "title": "Wrocław",
+              "score": 0.43171942234039307
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-23946-0000",
+              "title": "Rzeszów",
+              "score": 0.41634511947631836
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-22088-0000",
+              "title": "Czestochowa",
+              "score": 0.407368540763855
+            }
+          ]
+        },
+        {
+          "query_id": "Q11",
+          "query": "When did Cardiff become the capital of Wales?",
+          "expected_chunk_id": "simple-5179-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-5179-0000",
+              "title": "Cardiff",
+              "score": 0.6516999006271362
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-5179-0001",
+              "title": "Cardiff",
+              "score": 0.48563873767852783
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-18286-0000",
+              "title": "Newport, Wales",
+              "score": 0.4625929594039917
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-22883-0000",
+              "title": "Pyinmana",
+              "score": 0.37745487689971924
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-22882-0000",
+              "title": "Yangon",
+              "score": 0.37589895725250244
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-18657-0000",
+              "title": "Trenton, New Jersey",
+              "score": 0.3741570711135864
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-17705-0000",
+              "title": "Ludlow",
+              "score": 0.371141254901886
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-4597-0000",
+              "title": "Bristol",
+              "score": 0.3644150495529175
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-7323-0000",
+              "title": "County town",
+              "score": 0.35483598709106445
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-22882-0001",
+              "title": "Yangon",
+              "score": 0.35004574060440063
+            }
+          ]
+        },
+        {
+          "query_id": "Q12",
+          "query": "What does the Arabic name of Algiers mean?",
+          "expected_chunk_id": "simple-9610-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-9610-0000",
+              "title": "Algiers",
+              "score": 0.7098348736763
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-22060-0000",
+              "title": "Casablanca",
+              "score": 0.4796850085258484
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-7472-0003",
+              "title": "Tunisia",
+              "score": 0.468453049659729
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-21926-0000",
+              "title": "Al Ain",
+              "score": 0.4523559808731079
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-7620-0000",
+              "title": "Baghdad",
+              "score": 0.41824913024902344
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-10985-0000",
+              "title": "Cairo",
+              "score": 0.4129505157470703
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-7472-0001",
+              "title": "Tunisia",
+              "score": 0.4127706289291382
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-24281-0001",
+              "title": "Rabat",
+              "score": 0.39241987466812134
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-7472-0000",
+              "title": "Tunisia",
+              "score": 0.38936519622802734
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-11074-0000",
+              "title": "Alexandria",
+              "score": 0.37067580223083496
+            }
+          ]
+        },
+        {
+          "query_id": "Q13",
+          "query": "Which Great Lake is Chicago located beside?",
+          "expected_chunk_id": "simple-10193-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-10193-0000",
+              "title": "Chicago",
+              "score": 0.5160387754440308
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-10193-0008",
+              "title": "Chicago",
+              "score": 0.5075864791870117
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-10193-0002",
+              "title": "Chicago",
+              "score": 0.47264349460601807
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-10193-0005",
+              "title": "Chicago",
+              "score": 0.46708667278289795
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-10193-0010",
+              "title": "Chicago",
+              "score": 0.4191034436225891
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-10193-0007",
+              "title": "Chicago",
+              "score": 0.41008710861206055
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-24556-0000",
+              "title": "Milwaukee",
+              "score": 0.4094102382659912
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-18967-0000",
+              "title": "Peoria, Illinois",
+              "score": 0.4071929454803467
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-17333-0003",
+              "title": "Philadelphia",
+              "score": 0.4046700596809387
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-10193-0001",
+              "title": "Chicago",
+              "score": 0.39298510551452637
+            }
+          ]
+        },
+        {
+          "query_id": "Q14",
+          "query": "Which ski resort is near Grevena in the Pindos mountains?",
+          "expected_chunk_id": "simple-11332-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-11332-0000",
+              "title": "Grevena",
+              "score": 0.6111847758293152
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-5949-0000",
+              "title": "Sapporo",
+              "score": 0.33800995349884033
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-4702-0001",
+              "title": "Victoria, British Columbia",
+              "score": 0.3087078332901001
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-19541-0000",
+              "title": "Cusco Region",
+              "score": 0.30449897050857544
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-8011-0000",
+              "title": "Traverse City, Michigan",
+              "score": 0.30374109745025635
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-20542-0000",
+              "title": "Santa Cruz de Tenerife",
+              "score": 0.30096322298049927
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-11308-0000",
+              "title": "Argos",
+              "score": 0.298157274723053
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-5950-0000",
+              "title": "Hokkaidō Prefecture",
+              "score": 0.2932150363922119
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-21418-0000",
+              "title": "Bern",
+              "score": 0.2917299270629883
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-7282-0002",
+              "title": "Glasgow",
+              "score": 0.2913355231285095
+            }
+          ]
+        },
+        {
+          "query_id": "Q15",
+          "query": "Which part of Tallinn is a UNESCO World Heritage Site?",
+          "expected_chunk_id": "simple-11702-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-11702-0000",
+              "title": "Tallinn",
+              "score": 0.6172935962677002
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-11702-0001",
+              "title": "Tallinn",
+              "score": 0.5471424460411072
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-11612-0001",
+              "title": "Vilnius",
+              "score": 0.4807668924331665
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-8046-0000",
+              "title": "Riga",
+              "score": 0.4385244846343994
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-3989-0000",
+              "title": "Stockholm",
+              "score": 0.4075934886932373
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-3989-0001",
+              "title": "Stockholm",
+              "score": 0.38166260719299316
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-11314-0002",
+              "title": "Thessaloniki",
+              "score": 0.3812147378921509
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-18270-0000",
+              "title": "Tyresta National Park",
+              "score": 0.36749303340911865
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-27417-0000",
+              "title": "Bydgoszcz",
+              "score": 0.36136436462402344
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-7764-0002",
+              "title": "Helsinki",
+              "score": 0.36123591661453247
+            }
+          ]
+        },
+        {
+          "query_id": "Q16",
+          "query": "Which American president gave Monrovia its name?",
+          "expected_chunk_id": "simple-12396-0000",
+          "rank": null,
+          "hit_at_5": false,
+          "hit_at_10": false,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-9529-0004",
+              "title": "July 26",
+              "score": 0.3934500217437744
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-7172-0001",
+              "title": "Washington, D.C.",
+              "score": 0.3410834074020386
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-7172-0000",
+              "title": "Washington, D.C.",
+              "score": 0.321419894695282
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-7828-0007",
+              "title": "January 9",
+              "score": 0.30752938985824585
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-20425-0000",
+              "title": "Tampico",
+              "score": 0.3015371561050415
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-9529-0002",
+              "title": "July 26",
+              "score": 0.2883719205856323
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-9529-0010",
+              "title": "July 26",
+              "score": 0.28336501121520996
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-16536-0001",
+              "title": "Baltimore",
+              "score": 0.27555209398269653
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-7472-0002",
+              "title": "Tunisia",
+              "score": 0.2741537094116211
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-10090-0010",
+              "title": "November 27",
+              "score": 0.26199012994766235
+            }
+          ]
+        },
+        {
+          "query_id": "Q17",
+          "query": "Why is Miami called the Magic City?",
+          "expected_chunk_id": "simple-15017-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-15017-0000",
+              "title": "Miami",
+              "score": 0.5910758972167969
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-11246-0001",
+              "title": "Orlando, Florida",
+              "score": 0.4785284399986267
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-15017-0001",
+              "title": "Miami",
+              "score": 0.43868082761764526
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-15017-0002",
+              "title": "Miami",
+              "score": 0.42613816261291504
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-21230-0000",
+              "title": "Dallas",
+              "score": 0.3974642753601074
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-11246-0000",
+              "title": "Orlando, Florida",
+              "score": 0.3736642599105835
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-24112-0000",
+              "title": "Winter Springs, Florida",
+              "score": 0.36189669370651245
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-23948-0000",
+              "title": "Houston",
+              "score": 0.3494248390197754
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-14382-0001",
+              "title": "Cleveland",
+              "score": 0.3330090045928955
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-29119-0000",
+              "title": "Colima, Colima",
+              "score": 0.33299410343170166
+            }
+          ]
+        },
+        {
+          "query_id": "Q18",
+          "query": "During what years was Philadelphia the capital of the United States?",
+          "expected_chunk_id": "simple-17333-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-17333-0000",
+              "title": "Philadelphia",
+              "score": 0.6915810704231262
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-17333-0001",
+              "title": "Philadelphia",
+              "score": 0.5594067573547363
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-17333-0016",
+              "title": "Philadelphia",
+              "score": 0.4631572961807251
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-17333-0007",
+              "title": "Philadelphia",
+              "score": 0.4453306198120117
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-17333-0002",
+              "title": "Philadelphia",
+              "score": 0.43632662296295166
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-18876-0000",
+              "title": "Harrisburg, Pennsylvania",
+              "score": 0.42227351665496826
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-18639-0000",
+              "title": "Hartford, Connecticut",
+              "score": 0.4017243981361389
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-18639-0009",
+              "title": "Hartford, Connecticut",
+              "score": 0.40129411220550537
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-16536-0001",
+              "title": "Baltimore",
+              "score": 0.3943708539009094
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-7172-0001",
+              "title": "Washington, D.C.",
+              "score": 0.39096957445144653
+            }
+          ]
+        },
+        {
+          "query_id": "Q19",
+          "query": "Which river is Hanoi situated next to?",
+          "expected_chunk_id": "simple-22439-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-22439-0000",
+              "title": "Hanoi",
+              "score": 0.6571974754333496
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-10012-0005",
+              "title": "Ho Chi Minh City",
+              "score": 0.49723803997039795
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-10012-0002",
+              "title": "Ho Chi Minh City",
+              "score": 0.49639779329299927
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-10012-0001",
+              "title": "Ho Chi Minh City",
+              "score": 0.4830731749534607
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-10012-0000",
+              "title": "Ho Chi Minh City",
+              "score": 0.47922301292419434
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-5113-0000",
+              "title": "Chennai",
+              "score": 0.3984924554824829
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-9517-0000",
+              "title": "Seoul",
+              "score": 0.37279361486434937
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-11309-0000",
+              "title": "Sparta",
+              "score": 0.357646107673645
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-10012-0004",
+              "title": "Ho Chi Minh City",
+              "score": 0.35145413875579834
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-27439-0000",
+              "title": "Vientiane",
+              "score": 0.3307383060455322
+            }
+          ]
+        },
+        {
+          "query_id": "Q20",
+          "query": "At the mouth of which river is Rabat located?",
+          "expected_chunk_id": "simple-24281-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-24281-0000",
+              "title": "Rabat",
+              "score": 0.663711428642273
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-24281-0004",
+              "title": "Rabat",
+              "score": 0.5076891183853149
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-24281-0001",
+              "title": "Rabat",
+              "score": 0.3772861957550049
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-18637-0002",
+              "title": "Phoenix, Arizona",
+              "score": 0.3703317642211914
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-21558-0000",
+              "title": "Coimbatore",
+              "score": 0.34324371814727783
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-17439-0000",
+              "title": "Mysore",
+              "score": 0.3311058282852173
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-14443-0000",
+              "title": "Romford",
+              "score": 0.31743478775024414
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-21613-0002",
+              "title": "Hyderabad, India",
+              "score": 0.31448620557785034
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-21613-0004",
+              "title": "Hyderabad, India",
+              "score": 0.3108311891555786
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-12830-0001",
+              "title": "Maceió",
+              "score": 0.2999722361564636
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ef_search": 100,
+      "queries": 20,
+      "hits_at_5": 19,
+      "hits_at_10": 19,
+      "recall_at_5": 0.95,
+      "recall_at_10": 0.95,
+      "query_seconds_total": 0.011608100000557897,
+      "details": [
+        {
+          "query_id": "Q01",
+          "query": "Which city hosted both the 2008 Summer Olympics and the 2022 Winter Olympics?",
+          "expected_chunk_id": "simple-89-0000",
+          "rank": 5,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-4467-0005",
+              "title": "Paris",
+              "score": 0.5522025227546692
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-11262-0000",
+              "title": "Turin",
+              "score": 0.4085467457771301
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-474-0002",
+              "title": "Montreal",
+              "score": 0.40779149532318115
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-2965-0007",
+              "title": "Moscow",
+              "score": 0.4031141996383667
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-89-0000",
+              "title": "Beijing",
+              "score": 0.3964582681655884
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-24281-0004",
+              "title": "Rabat",
+              "score": 0.3947010636329651
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-2965-0001",
+              "title": "Moscow",
+              "score": 0.39260971546173096
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-11185-0002",
+              "title": "Mexico City",
+              "score": 0.3828181028366089
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-5259-0004",
+              "title": "Barcelona",
+              "score": 0.38116586208343506
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-4740-0002",
+              "title": "Melbourne",
+              "score": 0.37247300148010254
+            }
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "query": "What was the Roman name of Colchester?",
+          "expected_chunk_id": "simple-122-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-122-0000",
+              "title": "Colchester",
+              "score": 0.7244565486907959
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-9645-0001",
+              "title": "Canterbury",
+              "score": 0.5092078447341919
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-2875-0001",
+              "title": "Rome",
+              "score": 0.47685497999191284
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-2875-0000",
+              "title": "Rome",
+              "score": 0.44484758377075195
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-9307-0001",
+              "title": "Istanbul",
+              "score": 0.41425782442092896
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-122-0001",
+              "title": "Colchester",
+              "score": 0.4023247957229614
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-17772-0000",
+              "title": "Exeter",
+              "score": 0.39984846115112305
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-24298-0001",
+              "title": "Ancient Rome",
+              "score": 0.38902580738067627
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-2875-0003",
+              "title": "Rome",
+              "score": 0.38873547315597534
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-14875-0000",
+              "title": "Constantinople",
+              "score": 0.38361525535583496
+            }
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "query": "Which river separates northern and southern Dublin?",
+          "expected_chunk_id": "simple-186-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-186-0000",
+              "title": "Dublin",
+              "score": 0.5091270804405212
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-8561-0000",
+              "title": "Belfast",
+              "score": 0.5009170770645142
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-14739-0000",
+              "title": "Londonderry",
+              "score": 0.41702210903167725
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-21243-0000",
+              "title": "Isle of Man",
+              "score": 0.3582814335823059
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-24148-0000",
+              "title": "Newbridge, County Kildare",
+              "score": 0.35287487506866455
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-7282-0002",
+              "title": "Glasgow",
+              "score": 0.34700560569763184
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-7295-0000",
+              "title": "Dundee",
+              "score": 0.325097918510437
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-21243-0001",
+              "title": "Isle of Man",
+              "score": 0.31929242610931396
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-4864-0000",
+              "title": "Edinburgh",
+              "score": 0.30662596225738525
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-26092-0008",
+              "title": "Sunderland",
+              "score": 0.3049367666244507
+            }
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "query": "On which Hawaiian island is Honolulu located?",
+          "expected_chunk_id": "simple-333-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-333-0000",
+              "title": "Honolulu",
+              "score": 0.6389650702476501
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-7510-0000",
+              "title": "Tahiti",
+              "score": 0.4677388668060303
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-12442-0000",
+              "title": "Auckland",
+              "score": 0.42105889320373535
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-5770-0000",
+              "title": "Wellington",
+              "score": 0.4129418134689331
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-15190-0000",
+              "title": "Reykjavík",
+              "score": 0.41027748584747314
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-6684-0000",
+              "title": "Osaka",
+              "score": 0.37311387062072754
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-11702-0000",
+              "title": "Tallinn",
+              "score": 0.33706575632095337
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-18636-0000",
+              "title": "Juneau, Alaska",
+              "score": 0.33564621210098267
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-24149-0000",
+              "title": "Anaheim, California",
+              "score": 0.33197611570358276
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-9180-0000",
+              "title": "Santa Monica, California",
+              "score": 0.3253721594810486
+            }
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "query": "What attracts tourists to Las Vegas?",
+          "expected_chunk_id": "simple-432-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-432-0000",
+              "title": "Las Vegas",
+              "score": 0.5664262175559998
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-432-0001",
+              "title": "Las Vegas",
+              "score": 0.5172967910766602
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-3015-0004",
+              "title": "Los Angeles",
+              "score": 0.4700433611869812
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-473-0005",
+              "title": "Madrid",
+              "score": 0.4484565258026123
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-9180-0000",
+              "title": "Santa Monica, California",
+              "score": 0.38699352741241455
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-20187-0001",
+              "title": "Las Palmas de Gran Canaria",
+              "score": 0.37287890911102295
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-3015-0000",
+              "title": "Los Angeles",
+              "score": 0.35956501960754395
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-5259-0004",
+              "title": "Barcelona",
+              "score": 0.3586196303367615
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-5198-0002",
+              "title": "Venice",
+              "score": 0.35286056995391846
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-3015-0005",
+              "title": "Los Angeles",
+              "score": 0.34995877742767334
+            }
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "query": "What name did the Romans give the settlement that became London?",
+          "expected_chunk_id": "simple-460-0000",
+          "rank": 4,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-460-0001",
+              "title": "London",
+              "score": 0.6711603999137878
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-9645-0001",
+              "title": "Canterbury",
+              "score": 0.5726111531257629
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-460-0004",
+              "title": "London",
+              "score": 0.5328250527381897
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-460-0000",
+              "title": "London",
+              "score": 0.4945528507232666
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-122-0000",
+              "title": "Colchester",
+              "score": 0.48177510499954224
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-2875-0001",
+              "title": "Rome",
+              "score": 0.4679960608482361
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-7342-0000",
+              "title": "York",
+              "score": 0.46076756715774536
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-9307-0001",
+              "title": "Istanbul",
+              "score": 0.44867241382598877
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-460-0002",
+              "title": "London",
+              "score": 0.44190430641174316
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-24298-0001",
+              "title": "Ancient Rome",
+              "score": 0.43308573961257935
+            }
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "query": "At what elevation above sea level is Madrid located?",
+          "expected_chunk_id": "simple-473-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-473-0000",
+              "title": "Madrid",
+              "score": 0.46970194578170776
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-473-0003",
+              "title": "Madrid",
+              "score": 0.44305694103240967
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-473-0005",
+              "title": "Madrid",
+              "score": 0.4175446033477783
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-19171-0000",
+              "title": "Ceuta",
+              "score": 0.37361228466033936
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-20186-0000",
+              "title": "Málaga",
+              "score": 0.36080896854400635
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-20280-0000",
+              "title": "Cádiz",
+              "score": 0.3553650379180908
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-5259-0000",
+              "title": "Barcelona",
+              "score": 0.3514555096626282
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-20281-0000",
+              "title": "Mérida, Spain",
+              "score": 0.35059696435928345
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-11185-0001",
+              "title": "Mexico City",
+              "score": 0.3382847309112549
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-473-0002",
+              "title": "Madrid",
+              "score": 0.3364642858505249
+            }
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "query": "What river flows through Cologne?",
+          "expected_chunk_id": "simple-2878-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-2878-0000",
+              "title": "Cologne",
+              "score": 0.5348221659660339
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-2878-0001",
+              "title": "Cologne",
+              "score": 0.4412970542907715
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-14823-0000",
+              "title": "Wetzlar",
+              "score": 0.3524671792984009
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-26092-0008",
+              "title": "Sunderland",
+              "score": 0.34294426441192627
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-9414-0000",
+              "title": "Erfurt",
+              "score": 0.32748162746429443
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-10328-0000",
+              "title": "Düsseldorf",
+              "score": 0.3229343295097351
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-2922-0003",
+              "title": "Berlin",
+              "score": 0.3220939636230469
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-27049-0000",
+              "title": "Leverkusen",
+              "score": 0.3179587125778198
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-7805-0001",
+              "title": "Rio de Janeiro",
+              "score": 0.31645840406417847
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-8524-0001",
+              "title": "Dresden",
+              "score": 0.30743181705474854
+            }
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "query": "What two rivers meet in the centre of Sheffield?",
+          "expected_chunk_id": "simple-3511-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-3511-0000",
+              "title": "Sheffield",
+              "score": 0.46345752477645874
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-3511-0001",
+              "title": "Sheffield",
+              "score": 0.45124077796936035
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-26092-0008",
+              "title": "Sunderland",
+              "score": 0.4354695677757263
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-11604-0001",
+              "title": "Liverpool",
+              "score": 0.39967262744903564
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-7282-0002",
+              "title": "Glasgow",
+              "score": 0.39947354793548584
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-28301-0002",
+              "title": "Leeds",
+              "score": 0.39420759677886963
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-28301-0001",
+              "title": "Leeds",
+              "score": 0.38112109899520874
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-5179-0001",
+              "title": "Cardiff",
+              "score": 0.3746211528778076
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-11604-0002",
+              "title": "Liverpool",
+              "score": 0.36962997913360596
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-6416-0001",
+              "title": "Birmingham",
+              "score": 0.368769109249115
+            }
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "query": "Which river runs through Warsaw?",
+          "expected_chunk_id": "simple-4370-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-4370-0000",
+              "title": "Warsaw",
+              "score": 0.5607540011405945
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-21583-0000",
+              "title": "Szczecin",
+              "score": 0.5019945502281189
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-27417-0000",
+              "title": "Bydgoszcz",
+              "score": 0.49259018898010254
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-16321-0000",
+              "title": "Gliwice",
+              "score": 0.45738285779953003
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-18306-0000",
+              "title": "Gdańsk",
+              "score": 0.45737284421920776
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-26784-0000",
+              "title": "Katowice",
+              "score": 0.447137713432312
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-22118-0000",
+              "title": "Łódź",
+              "score": 0.43499112129211426
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-10847-0000",
+              "title": "Wrocław",
+              "score": 0.43171942234039307
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-23946-0000",
+              "title": "Rzeszów",
+              "score": 0.41634511947631836
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-22088-0000",
+              "title": "Czestochowa",
+              "score": 0.407368540763855
+            }
+          ]
+        },
+        {
+          "query_id": "Q11",
+          "query": "When did Cardiff become the capital of Wales?",
+          "expected_chunk_id": "simple-5179-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-5179-0000",
+              "title": "Cardiff",
+              "score": 0.6516999006271362
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-5179-0001",
+              "title": "Cardiff",
+              "score": 0.48563873767852783
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-18286-0000",
+              "title": "Newport, Wales",
+              "score": 0.4625929594039917
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-22883-0000",
+              "title": "Pyinmana",
+              "score": 0.37745487689971924
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-22882-0000",
+              "title": "Yangon",
+              "score": 0.37589895725250244
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-18657-0000",
+              "title": "Trenton, New Jersey",
+              "score": 0.3741570711135864
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-17705-0000",
+              "title": "Ludlow",
+              "score": 0.371141254901886
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-4597-0000",
+              "title": "Bristol",
+              "score": 0.3644150495529175
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-7323-0000",
+              "title": "County town",
+              "score": 0.35483598709106445
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-22882-0001",
+              "title": "Yangon",
+              "score": 0.35004574060440063
+            }
+          ]
+        },
+        {
+          "query_id": "Q12",
+          "query": "What does the Arabic name of Algiers mean?",
+          "expected_chunk_id": "simple-9610-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-9610-0000",
+              "title": "Algiers",
+              "score": 0.7098348736763
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-22060-0000",
+              "title": "Casablanca",
+              "score": 0.4796850085258484
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-7472-0003",
+              "title": "Tunisia",
+              "score": 0.468453049659729
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-21926-0000",
+              "title": "Al Ain",
+              "score": 0.4523559808731079
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-7620-0000",
+              "title": "Baghdad",
+              "score": 0.41824913024902344
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-10985-0000",
+              "title": "Cairo",
+              "score": 0.4129505157470703
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-7472-0001",
+              "title": "Tunisia",
+              "score": 0.4127706289291382
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-24281-0001",
+              "title": "Rabat",
+              "score": 0.39241987466812134
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-7472-0000",
+              "title": "Tunisia",
+              "score": 0.38936519622802734
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-11074-0000",
+              "title": "Alexandria",
+              "score": 0.37067580223083496
+            }
+          ]
+        },
+        {
+          "query_id": "Q13",
+          "query": "Which Great Lake is Chicago located beside?",
+          "expected_chunk_id": "simple-10193-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-10193-0000",
+              "title": "Chicago",
+              "score": 0.5160387754440308
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-10193-0008",
+              "title": "Chicago",
+              "score": 0.5075864791870117
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-10193-0002",
+              "title": "Chicago",
+              "score": 0.47264349460601807
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-10193-0005",
+              "title": "Chicago",
+              "score": 0.46708667278289795
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-10193-0010",
+              "title": "Chicago",
+              "score": 0.4191034436225891
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-10193-0007",
+              "title": "Chicago",
+              "score": 0.41008710861206055
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-24556-0000",
+              "title": "Milwaukee",
+              "score": 0.4094102382659912
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-18967-0000",
+              "title": "Peoria, Illinois",
+              "score": 0.4071929454803467
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-17333-0003",
+              "title": "Philadelphia",
+              "score": 0.4046700596809387
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-10193-0001",
+              "title": "Chicago",
+              "score": 0.39298510551452637
+            }
+          ]
+        },
+        {
+          "query_id": "Q14",
+          "query": "Which ski resort is near Grevena in the Pindos mountains?",
+          "expected_chunk_id": "simple-11332-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-11332-0000",
+              "title": "Grevena",
+              "score": 0.6111847758293152
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-5949-0000",
+              "title": "Sapporo",
+              "score": 0.33800995349884033
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-4702-0001",
+              "title": "Victoria, British Columbia",
+              "score": 0.3087078332901001
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-19541-0000",
+              "title": "Cusco Region",
+              "score": 0.30449897050857544
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-8011-0000",
+              "title": "Traverse City, Michigan",
+              "score": 0.30374109745025635
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-20542-0000",
+              "title": "Santa Cruz de Tenerife",
+              "score": 0.30096322298049927
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-11308-0000",
+              "title": "Argos",
+              "score": 0.298157274723053
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-5950-0000",
+              "title": "Hokkaidō Prefecture",
+              "score": 0.2932150363922119
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-21418-0000",
+              "title": "Bern",
+              "score": 0.2917299270629883
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-7282-0002",
+              "title": "Glasgow",
+              "score": 0.2913355231285095
+            }
+          ]
+        },
+        {
+          "query_id": "Q15",
+          "query": "Which part of Tallinn is a UNESCO World Heritage Site?",
+          "expected_chunk_id": "simple-11702-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-11702-0000",
+              "title": "Tallinn",
+              "score": 0.6172935962677002
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-11702-0001",
+              "title": "Tallinn",
+              "score": 0.5471424460411072
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-11612-0001",
+              "title": "Vilnius",
+              "score": 0.4807668924331665
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-8046-0000",
+              "title": "Riga",
+              "score": 0.4385244846343994
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-3989-0000",
+              "title": "Stockholm",
+              "score": 0.4075934886932373
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-3989-0001",
+              "title": "Stockholm",
+              "score": 0.38166260719299316
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-11314-0002",
+              "title": "Thessaloniki",
+              "score": 0.3812147378921509
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-18270-0000",
+              "title": "Tyresta National Park",
+              "score": 0.36749303340911865
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-27417-0000",
+              "title": "Bydgoszcz",
+              "score": 0.36136436462402344
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-7764-0002",
+              "title": "Helsinki",
+              "score": 0.36123591661453247
+            }
+          ]
+        },
+        {
+          "query_id": "Q16",
+          "query": "Which American president gave Monrovia its name?",
+          "expected_chunk_id": "simple-12396-0000",
+          "rank": null,
+          "hit_at_5": false,
+          "hit_at_10": false,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-9529-0004",
+              "title": "July 26",
+              "score": 0.3934500217437744
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-7172-0001",
+              "title": "Washington, D.C.",
+              "score": 0.3410834074020386
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-7172-0000",
+              "title": "Washington, D.C.",
+              "score": 0.321419894695282
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-7828-0007",
+              "title": "January 9",
+              "score": 0.30752938985824585
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-20425-0000",
+              "title": "Tampico",
+              "score": 0.3015371561050415
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-9529-0002",
+              "title": "July 26",
+              "score": 0.2883719205856323
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-9529-0010",
+              "title": "July 26",
+              "score": 0.28336501121520996
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-16536-0001",
+              "title": "Baltimore",
+              "score": 0.27555209398269653
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-7472-0002",
+              "title": "Tunisia",
+              "score": 0.2741537094116211
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-10090-0010",
+              "title": "November 27",
+              "score": 0.26199012994766235
+            }
+          ]
+        },
+        {
+          "query_id": "Q17",
+          "query": "Why is Miami called the Magic City?",
+          "expected_chunk_id": "simple-15017-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-15017-0000",
+              "title": "Miami",
+              "score": 0.5910758972167969
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-11246-0001",
+              "title": "Orlando, Florida",
+              "score": 0.4785284399986267
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-15017-0001",
+              "title": "Miami",
+              "score": 0.43868082761764526
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-15017-0002",
+              "title": "Miami",
+              "score": 0.42613816261291504
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-21230-0000",
+              "title": "Dallas",
+              "score": 0.3974642753601074
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-11246-0000",
+              "title": "Orlando, Florida",
+              "score": 0.3736642599105835
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-24112-0000",
+              "title": "Winter Springs, Florida",
+              "score": 0.36189669370651245
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-23948-0000",
+              "title": "Houston",
+              "score": 0.3494248390197754
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-14382-0001",
+              "title": "Cleveland",
+              "score": 0.3330090045928955
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-29119-0000",
+              "title": "Colima, Colima",
+              "score": 0.33299410343170166
+            }
+          ]
+        },
+        {
+          "query_id": "Q18",
+          "query": "During what years was Philadelphia the capital of the United States?",
+          "expected_chunk_id": "simple-17333-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-17333-0000",
+              "title": "Philadelphia",
+              "score": 0.6915810704231262
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-17333-0001",
+              "title": "Philadelphia",
+              "score": 0.5594067573547363
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-17333-0016",
+              "title": "Philadelphia",
+              "score": 0.4631572961807251
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-17333-0007",
+              "title": "Philadelphia",
+              "score": 0.4453306198120117
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-17333-0002",
+              "title": "Philadelphia",
+              "score": 0.43632662296295166
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-18876-0000",
+              "title": "Harrisburg, Pennsylvania",
+              "score": 0.42227351665496826
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-18639-0000",
+              "title": "Hartford, Connecticut",
+              "score": 0.4017243981361389
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-18639-0009",
+              "title": "Hartford, Connecticut",
+              "score": 0.40129411220550537
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-16536-0001",
+              "title": "Baltimore",
+              "score": 0.3943708539009094
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-7172-0001",
+              "title": "Washington, D.C.",
+              "score": 0.39096957445144653
+            }
+          ]
+        },
+        {
+          "query_id": "Q19",
+          "query": "Which river is Hanoi situated next to?",
+          "expected_chunk_id": "simple-22439-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-22439-0000",
+              "title": "Hanoi",
+              "score": 0.6571974754333496
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-10012-0005",
+              "title": "Ho Chi Minh City",
+              "score": 0.49723803997039795
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-10012-0002",
+              "title": "Ho Chi Minh City",
+              "score": 0.49639779329299927
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-10012-0001",
+              "title": "Ho Chi Minh City",
+              "score": 0.4830731749534607
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-10012-0000",
+              "title": "Ho Chi Minh City",
+              "score": 0.47922301292419434
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-5113-0000",
+              "title": "Chennai",
+              "score": 0.3984924554824829
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-9517-0000",
+              "title": "Seoul",
+              "score": 0.37279361486434937
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-11309-0000",
+              "title": "Sparta",
+              "score": 0.357646107673645
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-10012-0004",
+              "title": "Ho Chi Minh City",
+              "score": 0.35145413875579834
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-27439-0000",
+              "title": "Vientiane",
+              "score": 0.3307383060455322
+            }
+          ]
+        },
+        {
+          "query_id": "Q20",
+          "query": "At the mouth of which river is Rabat located?",
+          "expected_chunk_id": "simple-24281-0000",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "top10": [
+            {
+              "rank": 1,
+              "chunk_id": "simple-24281-0000",
+              "title": "Rabat",
+              "score": 0.663711428642273
+            },
+            {
+              "rank": 2,
+              "chunk_id": "simple-24281-0004",
+              "title": "Rabat",
+              "score": 0.5076891183853149
+            },
+            {
+              "rank": 3,
+              "chunk_id": "simple-24281-0001",
+              "title": "Rabat",
+              "score": 0.3772861957550049
+            },
+            {
+              "rank": 4,
+              "chunk_id": "simple-18637-0002",
+              "title": "Phoenix, Arizona",
+              "score": 0.3703317642211914
+            },
+            {
+              "rank": 5,
+              "chunk_id": "simple-21558-0000",
+              "title": "Coimbatore",
+              "score": 0.34324371814727783
+            },
+            {
+              "rank": 6,
+              "chunk_id": "simple-17439-0000",
+              "title": "Mysore",
+              "score": 0.3311058282852173
+            },
+            {
+              "rank": 7,
+              "chunk_id": "simple-14443-0000",
+              "title": "Romford",
+              "score": 0.31743478775024414
+            },
+            {
+              "rank": 8,
+              "chunk_id": "simple-21613-0002",
+              "title": "Hyderabad, India",
+              "score": 0.31448620557785034
+            },
+            {
+              "rank": 9,
+              "chunk_id": "simple-21613-0004",
+              "title": "Hyderabad, India",
+              "score": 0.3108311891555786
+            },
+            {
+              "rank": 10,
+              "chunk_id": "simple-12830-0001",
+              "title": "Maceió",
+              "score": 0.2999722361564636
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "final": {
+    "queries": 20,
+    "hits_at_5": 19,
+    "hits_at_10": 19,
+    "recall_at_5": 0.95,
+    "recall_at_10": 0.95,
+    "query_seconds_total": 0.011646099999779835,
+    "details": [
+      {
+        "query_id": "Q01",
+        "query": "Which city hosted both the 2008 Summer Olympics and the 2022 Winter Olympics?",
+        "expected_chunk_id": "simple-89-0000",
+        "rank": 5,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-4467-0005",
+            "title": "Paris",
+            "score": 0.5522025227546692
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-11262-0000",
+            "title": "Turin",
+            "score": 0.4085467457771301
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-474-0002",
+            "title": "Montreal",
+            "score": 0.40779149532318115
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-2965-0007",
+            "title": "Moscow",
+            "score": 0.4031141996383667
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-89-0000",
+            "title": "Beijing",
+            "score": 0.3964582681655884
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-24281-0004",
+            "title": "Rabat",
+            "score": 0.3947010636329651
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-2965-0001",
+            "title": "Moscow",
+            "score": 0.39260971546173096
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-11185-0002",
+            "title": "Mexico City",
+            "score": 0.3828181028366089
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-5259-0004",
+            "title": "Barcelona",
+            "score": 0.38116586208343506
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-4740-0002",
+            "title": "Melbourne",
+            "score": 0.37247300148010254
+          }
+        ]
+      },
+      {
+        "query_id": "Q02",
+        "query": "What was the Roman name of Colchester?",
+        "expected_chunk_id": "simple-122-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-122-0000",
+            "title": "Colchester",
+            "score": 0.7244565486907959
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-9645-0001",
+            "title": "Canterbury",
+            "score": 0.5092078447341919
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-2875-0001",
+            "title": "Rome",
+            "score": 0.47685497999191284
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-2875-0000",
+            "title": "Rome",
+            "score": 0.44484758377075195
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-9307-0001",
+            "title": "Istanbul",
+            "score": 0.41425782442092896
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-122-0001",
+            "title": "Colchester",
+            "score": 0.4023247957229614
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-17772-0000",
+            "title": "Exeter",
+            "score": 0.39984846115112305
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-24298-0001",
+            "title": "Ancient Rome",
+            "score": 0.38902580738067627
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-2875-0003",
+            "title": "Rome",
+            "score": 0.38873547315597534
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-14875-0000",
+            "title": "Constantinople",
+            "score": 0.38361525535583496
+          }
+        ]
+      },
+      {
+        "query_id": "Q03",
+        "query": "Which river separates northern and southern Dublin?",
+        "expected_chunk_id": "simple-186-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-186-0000",
+            "title": "Dublin",
+            "score": 0.5091270804405212
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-8561-0000",
+            "title": "Belfast",
+            "score": 0.5009170770645142
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-14739-0000",
+            "title": "Londonderry",
+            "score": 0.41702210903167725
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-21243-0000",
+            "title": "Isle of Man",
+            "score": 0.3582814335823059
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-24148-0000",
+            "title": "Newbridge, County Kildare",
+            "score": 0.35287487506866455
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-7282-0002",
+            "title": "Glasgow",
+            "score": 0.34700560569763184
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-7295-0000",
+            "title": "Dundee",
+            "score": 0.325097918510437
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-21243-0001",
+            "title": "Isle of Man",
+            "score": 0.31929242610931396
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-4864-0000",
+            "title": "Edinburgh",
+            "score": 0.30662596225738525
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-26092-0008",
+            "title": "Sunderland",
+            "score": 0.3049367666244507
+          }
+        ]
+      },
+      {
+        "query_id": "Q04",
+        "query": "On which Hawaiian island is Honolulu located?",
+        "expected_chunk_id": "simple-333-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-333-0000",
+            "title": "Honolulu",
+            "score": 0.6389650702476501
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-7510-0000",
+            "title": "Tahiti",
+            "score": 0.4677388668060303
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-12442-0000",
+            "title": "Auckland",
+            "score": 0.42105889320373535
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-5770-0000",
+            "title": "Wellington",
+            "score": 0.4129418134689331
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-15190-0000",
+            "title": "Reykjavík",
+            "score": 0.41027748584747314
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-6684-0000",
+            "title": "Osaka",
+            "score": 0.37311387062072754
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-11702-0000",
+            "title": "Tallinn",
+            "score": 0.33706575632095337
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-18636-0000",
+            "title": "Juneau, Alaska",
+            "score": 0.33564621210098267
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-24149-0000",
+            "title": "Anaheim, California",
+            "score": 0.33197611570358276
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-9180-0000",
+            "title": "Santa Monica, California",
+            "score": 0.3253721594810486
+          }
+        ]
+      },
+      {
+        "query_id": "Q05",
+        "query": "What attracts tourists to Las Vegas?",
+        "expected_chunk_id": "simple-432-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-432-0000",
+            "title": "Las Vegas",
+            "score": 0.5664262175559998
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-432-0001",
+            "title": "Las Vegas",
+            "score": 0.5172967910766602
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-3015-0004",
+            "title": "Los Angeles",
+            "score": 0.4700433611869812
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-473-0005",
+            "title": "Madrid",
+            "score": 0.4484565258026123
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-9180-0000",
+            "title": "Santa Monica, California",
+            "score": 0.38699352741241455
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-20187-0001",
+            "title": "Las Palmas de Gran Canaria",
+            "score": 0.37287890911102295
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-3015-0000",
+            "title": "Los Angeles",
+            "score": 0.35956501960754395
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-5259-0004",
+            "title": "Barcelona",
+            "score": 0.3586196303367615
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-5198-0002",
+            "title": "Venice",
+            "score": 0.35286056995391846
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-3015-0005",
+            "title": "Los Angeles",
+            "score": 0.34995877742767334
+          }
+        ]
+      },
+      {
+        "query_id": "Q06",
+        "query": "What name did the Romans give the settlement that became London?",
+        "expected_chunk_id": "simple-460-0000",
+        "rank": 4,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-460-0001",
+            "title": "London",
+            "score": 0.6711603999137878
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-9645-0001",
+            "title": "Canterbury",
+            "score": 0.5726111531257629
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-460-0004",
+            "title": "London",
+            "score": 0.5328250527381897
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-460-0000",
+            "title": "London",
+            "score": 0.4945528507232666
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-122-0000",
+            "title": "Colchester",
+            "score": 0.48177510499954224
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-2875-0001",
+            "title": "Rome",
+            "score": 0.4679960608482361
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-7342-0000",
+            "title": "York",
+            "score": 0.46076756715774536
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-9307-0001",
+            "title": "Istanbul",
+            "score": 0.44867241382598877
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-460-0002",
+            "title": "London",
+            "score": 0.44190430641174316
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-24298-0001",
+            "title": "Ancient Rome",
+            "score": 0.43308573961257935
+          }
+        ]
+      },
+      {
+        "query_id": "Q07",
+        "query": "At what elevation above sea level is Madrid located?",
+        "expected_chunk_id": "simple-473-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-473-0000",
+            "title": "Madrid",
+            "score": 0.46970194578170776
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-473-0003",
+            "title": "Madrid",
+            "score": 0.44305694103240967
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-473-0005",
+            "title": "Madrid",
+            "score": 0.4175446033477783
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-19171-0000",
+            "title": "Ceuta",
+            "score": 0.37361228466033936
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-20186-0000",
+            "title": "Málaga",
+            "score": 0.36080896854400635
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-20280-0000",
+            "title": "Cádiz",
+            "score": 0.3553650379180908
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-5259-0000",
+            "title": "Barcelona",
+            "score": 0.3514555096626282
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-20281-0000",
+            "title": "Mérida, Spain",
+            "score": 0.35059696435928345
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-11185-0001",
+            "title": "Mexico City",
+            "score": 0.3382847309112549
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-473-0002",
+            "title": "Madrid",
+            "score": 0.3364642858505249
+          }
+        ]
+      },
+      {
+        "query_id": "Q08",
+        "query": "What river flows through Cologne?",
+        "expected_chunk_id": "simple-2878-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-2878-0000",
+            "title": "Cologne",
+            "score": 0.5348221659660339
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-2878-0001",
+            "title": "Cologne",
+            "score": 0.4412970542907715
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-14823-0000",
+            "title": "Wetzlar",
+            "score": 0.3524671792984009
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-26092-0008",
+            "title": "Sunderland",
+            "score": 0.34294426441192627
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-9414-0000",
+            "title": "Erfurt",
+            "score": 0.32748162746429443
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-10328-0000",
+            "title": "Düsseldorf",
+            "score": 0.3229343295097351
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-2922-0003",
+            "title": "Berlin",
+            "score": 0.3220939636230469
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-27049-0000",
+            "title": "Leverkusen",
+            "score": 0.3179587125778198
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-7805-0001",
+            "title": "Rio de Janeiro",
+            "score": 0.31645840406417847
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-8524-0001",
+            "title": "Dresden",
+            "score": 0.30743181705474854
+          }
+        ]
+      },
+      {
+        "query_id": "Q09",
+        "query": "What two rivers meet in the centre of Sheffield?",
+        "expected_chunk_id": "simple-3511-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-3511-0000",
+            "title": "Sheffield",
+            "score": 0.46345752477645874
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-3511-0001",
+            "title": "Sheffield",
+            "score": 0.45124077796936035
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-26092-0008",
+            "title": "Sunderland",
+            "score": 0.4354695677757263
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-11604-0001",
+            "title": "Liverpool",
+            "score": 0.39967262744903564
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-7282-0002",
+            "title": "Glasgow",
+            "score": 0.39947354793548584
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-28301-0002",
+            "title": "Leeds",
+            "score": 0.39420759677886963
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-28301-0001",
+            "title": "Leeds",
+            "score": 0.38112109899520874
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-5179-0001",
+            "title": "Cardiff",
+            "score": 0.3746211528778076
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-11604-0002",
+            "title": "Liverpool",
+            "score": 0.36962997913360596
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-6416-0001",
+            "title": "Birmingham",
+            "score": 0.368769109249115
+          }
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "query": "Which river runs through Warsaw?",
+        "expected_chunk_id": "simple-4370-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-4370-0000",
+            "title": "Warsaw",
+            "score": 0.5607540011405945
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-21583-0000",
+            "title": "Szczecin",
+            "score": 0.5019945502281189
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-27417-0000",
+            "title": "Bydgoszcz",
+            "score": 0.49259018898010254
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-16321-0000",
+            "title": "Gliwice",
+            "score": 0.45738285779953003
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-18306-0000",
+            "title": "Gdańsk",
+            "score": 0.45737284421920776
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-26784-0000",
+            "title": "Katowice",
+            "score": 0.447137713432312
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-22118-0000",
+            "title": "Łódź",
+            "score": 0.43499112129211426
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-10847-0000",
+            "title": "Wrocław",
+            "score": 0.43171942234039307
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-23946-0000",
+            "title": "Rzeszów",
+            "score": 0.41634511947631836
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-22088-0000",
+            "title": "Czestochowa",
+            "score": 0.407368540763855
+          }
+        ]
+      },
+      {
+        "query_id": "Q11",
+        "query": "When did Cardiff become the capital of Wales?",
+        "expected_chunk_id": "simple-5179-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-5179-0000",
+            "title": "Cardiff",
+            "score": 0.6516999006271362
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-5179-0001",
+            "title": "Cardiff",
+            "score": 0.48563873767852783
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-18286-0000",
+            "title": "Newport, Wales",
+            "score": 0.4625929594039917
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-22883-0000",
+            "title": "Pyinmana",
+            "score": 0.37745487689971924
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-22882-0000",
+            "title": "Yangon",
+            "score": 0.37589895725250244
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-18657-0000",
+            "title": "Trenton, New Jersey",
+            "score": 0.3741570711135864
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-17705-0000",
+            "title": "Ludlow",
+            "score": 0.371141254901886
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-4597-0000",
+            "title": "Bristol",
+            "score": 0.3644150495529175
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-7323-0000",
+            "title": "County town",
+            "score": 0.35483598709106445
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-22882-0001",
+            "title": "Yangon",
+            "score": 0.35004574060440063
+          }
+        ]
+      },
+      {
+        "query_id": "Q12",
+        "query": "What does the Arabic name of Algiers mean?",
+        "expected_chunk_id": "simple-9610-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-9610-0000",
+            "title": "Algiers",
+            "score": 0.7098348736763
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-22060-0000",
+            "title": "Casablanca",
+            "score": 0.4796850085258484
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-7472-0003",
+            "title": "Tunisia",
+            "score": 0.468453049659729
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-21926-0000",
+            "title": "Al Ain",
+            "score": 0.4523559808731079
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-7620-0000",
+            "title": "Baghdad",
+            "score": 0.41824913024902344
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-10985-0000",
+            "title": "Cairo",
+            "score": 0.4129505157470703
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-7472-0001",
+            "title": "Tunisia",
+            "score": 0.4127706289291382
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-24281-0001",
+            "title": "Rabat",
+            "score": 0.39241987466812134
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-7472-0000",
+            "title": "Tunisia",
+            "score": 0.38936519622802734
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-11074-0000",
+            "title": "Alexandria",
+            "score": 0.37067580223083496
+          }
+        ]
+      },
+      {
+        "query_id": "Q13",
+        "query": "Which Great Lake is Chicago located beside?",
+        "expected_chunk_id": "simple-10193-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-10193-0000",
+            "title": "Chicago",
+            "score": 0.5160387754440308
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-10193-0008",
+            "title": "Chicago",
+            "score": 0.5075864791870117
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-10193-0002",
+            "title": "Chicago",
+            "score": 0.47264349460601807
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-10193-0005",
+            "title": "Chicago",
+            "score": 0.46708667278289795
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-10193-0010",
+            "title": "Chicago",
+            "score": 0.4191034436225891
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-10193-0007",
+            "title": "Chicago",
+            "score": 0.41008710861206055
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-24556-0000",
+            "title": "Milwaukee",
+            "score": 0.4094102382659912
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-18967-0000",
+            "title": "Peoria, Illinois",
+            "score": 0.4071929454803467
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-17333-0003",
+            "title": "Philadelphia",
+            "score": 0.4046700596809387
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-10193-0001",
+            "title": "Chicago",
+            "score": 0.39298510551452637
+          }
+        ]
+      },
+      {
+        "query_id": "Q14",
+        "query": "Which ski resort is near Grevena in the Pindos mountains?",
+        "expected_chunk_id": "simple-11332-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-11332-0000",
+            "title": "Grevena",
+            "score": 0.6111847758293152
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-5949-0000",
+            "title": "Sapporo",
+            "score": 0.33800995349884033
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-4702-0001",
+            "title": "Victoria, British Columbia",
+            "score": 0.3087078332901001
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-19541-0000",
+            "title": "Cusco Region",
+            "score": 0.30449897050857544
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-8011-0000",
+            "title": "Traverse City, Michigan",
+            "score": 0.30374109745025635
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-20542-0000",
+            "title": "Santa Cruz de Tenerife",
+            "score": 0.30096322298049927
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-11308-0000",
+            "title": "Argos",
+            "score": 0.298157274723053
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-5950-0000",
+            "title": "Hokkaidō Prefecture",
+            "score": 0.2932150363922119
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-21418-0000",
+            "title": "Bern",
+            "score": 0.2917299270629883
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-7282-0002",
+            "title": "Glasgow",
+            "score": 0.2913355231285095
+          }
+        ]
+      },
+      {
+        "query_id": "Q15",
+        "query": "Which part of Tallinn is a UNESCO World Heritage Site?",
+        "expected_chunk_id": "simple-11702-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-11702-0000",
+            "title": "Tallinn",
+            "score": 0.6172935962677002
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-11702-0001",
+            "title": "Tallinn",
+            "score": 0.5471424460411072
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-11612-0001",
+            "title": "Vilnius",
+            "score": 0.4807668924331665
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-8046-0000",
+            "title": "Riga",
+            "score": 0.4385244846343994
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-3989-0000",
+            "title": "Stockholm",
+            "score": 0.4075934886932373
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-3989-0001",
+            "title": "Stockholm",
+            "score": 0.38166260719299316
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-11314-0002",
+            "title": "Thessaloniki",
+            "score": 0.3812147378921509
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-18270-0000",
+            "title": "Tyresta National Park",
+            "score": 0.36749303340911865
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-27417-0000",
+            "title": "Bydgoszcz",
+            "score": 0.36136436462402344
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-7764-0002",
+            "title": "Helsinki",
+            "score": 0.36123591661453247
+          }
+        ]
+      },
+      {
+        "query_id": "Q16",
+        "query": "Which American president gave Monrovia its name?",
+        "expected_chunk_id": "simple-12396-0000",
+        "rank": null,
+        "hit_at_5": false,
+        "hit_at_10": false,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-9529-0004",
+            "title": "July 26",
+            "score": 0.3934500217437744
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-7172-0001",
+            "title": "Washington, D.C.",
+            "score": 0.3410834074020386
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-7172-0000",
+            "title": "Washington, D.C.",
+            "score": 0.321419894695282
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-7828-0007",
+            "title": "January 9",
+            "score": 0.30752938985824585
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-20425-0000",
+            "title": "Tampico",
+            "score": 0.3015371561050415
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-9529-0002",
+            "title": "July 26",
+            "score": 0.2883719205856323
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-9529-0010",
+            "title": "July 26",
+            "score": 0.28336501121520996
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-16536-0001",
+            "title": "Baltimore",
+            "score": 0.27555209398269653
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-7472-0002",
+            "title": "Tunisia",
+            "score": 0.2741537094116211
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-10090-0010",
+            "title": "November 27",
+            "score": 0.26199012994766235
+          }
+        ]
+      },
+      {
+        "query_id": "Q17",
+        "query": "Why is Miami called the Magic City?",
+        "expected_chunk_id": "simple-15017-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-15017-0000",
+            "title": "Miami",
+            "score": 0.5910758972167969
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-11246-0001",
+            "title": "Orlando, Florida",
+            "score": 0.4785284399986267
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-15017-0001",
+            "title": "Miami",
+            "score": 0.43868082761764526
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-15017-0002",
+            "title": "Miami",
+            "score": 0.42613816261291504
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-21230-0000",
+            "title": "Dallas",
+            "score": 0.3974642753601074
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-11246-0000",
+            "title": "Orlando, Florida",
+            "score": 0.3736642599105835
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-24112-0000",
+            "title": "Winter Springs, Florida",
+            "score": 0.36189669370651245
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-23948-0000",
+            "title": "Houston",
+            "score": 0.3494248390197754
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-14382-0001",
+            "title": "Cleveland",
+            "score": 0.3330090045928955
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-29119-0000",
+            "title": "Colima, Colima",
+            "score": 0.33299410343170166
+          }
+        ]
+      },
+      {
+        "query_id": "Q18",
+        "query": "During what years was Philadelphia the capital of the United States?",
+        "expected_chunk_id": "simple-17333-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-17333-0000",
+            "title": "Philadelphia",
+            "score": 0.6915810704231262
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-17333-0001",
+            "title": "Philadelphia",
+            "score": 0.5594067573547363
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-17333-0016",
+            "title": "Philadelphia",
+            "score": 0.4631572961807251
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-17333-0007",
+            "title": "Philadelphia",
+            "score": 0.4453306198120117
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-17333-0002",
+            "title": "Philadelphia",
+            "score": 0.43632662296295166
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-18876-0000",
+            "title": "Harrisburg, Pennsylvania",
+            "score": 0.42227351665496826
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-18639-0000",
+            "title": "Hartford, Connecticut",
+            "score": 0.4017243981361389
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-18639-0009",
+            "title": "Hartford, Connecticut",
+            "score": 0.40129411220550537
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-16536-0001",
+            "title": "Baltimore",
+            "score": 0.3943708539009094
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-7172-0001",
+            "title": "Washington, D.C.",
+            "score": 0.39096957445144653
+          }
+        ]
+      },
+      {
+        "query_id": "Q19",
+        "query": "Which river is Hanoi situated next to?",
+        "expected_chunk_id": "simple-22439-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-22439-0000",
+            "title": "Hanoi",
+            "score": 0.6571974754333496
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-10012-0005",
+            "title": "Ho Chi Minh City",
+            "score": 0.49723803997039795
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-10012-0002",
+            "title": "Ho Chi Minh City",
+            "score": 0.49639779329299927
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-10012-0001",
+            "title": "Ho Chi Minh City",
+            "score": 0.4830731749534607
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-10012-0000",
+            "title": "Ho Chi Minh City",
+            "score": 0.47922301292419434
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-5113-0000",
+            "title": "Chennai",
+            "score": 0.3984924554824829
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-9517-0000",
+            "title": "Seoul",
+            "score": 0.37279361486434937
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-11309-0000",
+            "title": "Sparta",
+            "score": 0.357646107673645
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-10012-0004",
+            "title": "Ho Chi Minh City",
+            "score": 0.35145413875579834
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-27439-0000",
+            "title": "Vientiane",
+            "score": 0.3307383060455322
+          }
+        ]
+      },
+      {
+        "query_id": "Q20",
+        "query": "At the mouth of which river is Rabat located?",
+        "expected_chunk_id": "simple-24281-0000",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "top10": [
+          {
+            "rank": 1,
+            "chunk_id": "simple-24281-0000",
+            "title": "Rabat",
+            "score": 0.663711428642273
+          },
+          {
+            "rank": 2,
+            "chunk_id": "simple-24281-0004",
+            "title": "Rabat",
+            "score": 0.5076891183853149
+          },
+          {
+            "rank": 3,
+            "chunk_id": "simple-24281-0001",
+            "title": "Rabat",
+            "score": 0.3772861957550049
+          },
+          {
+            "rank": 4,
+            "chunk_id": "simple-18637-0002",
+            "title": "Phoenix, Arizona",
+            "score": 0.3703317642211914
+          },
+          {
+            "rank": 5,
+            "chunk_id": "simple-21558-0000",
+            "title": "Coimbatore",
+            "score": 0.34324371814727783
+          },
+          {
+            "rank": 6,
+            "chunk_id": "simple-17439-0000",
+            "title": "Mysore",
+            "score": 0.3311058282852173
+          },
+          {
+            "rank": 7,
+            "chunk_id": "simple-14443-0000",
+            "title": "Romford",
+            "score": 0.31743478775024414
+          },
+          {
+            "rank": 8,
+            "chunk_id": "simple-21613-0002",
+            "title": "Hyderabad, India",
+            "score": 0.31448620557785034
+          },
+          {
+            "rank": 9,
+            "chunk_id": "simple-21613-0004",
+            "title": "Hyderabad, India",
+            "score": 0.3108311891555786
+          },
+          {
+            "rank": 10,
+            "chunk_id": "simple-12830-0001",
+            "title": "Maceió",
+            "score": 0.2999722361564636
+          }
+        ]
+      }
+    ]
+  }
+}

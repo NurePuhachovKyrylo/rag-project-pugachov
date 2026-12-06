@@ -1,0 +1,62 @@
+{
+  "corpus_sha256": "f3a4082ce163a862d5c8972db26d437b62f4916251a6bba5f846a432c3e359c4",
+  "eval_set_sha256": "d3271dd8d5544da2f3879989ce931f119eb19232f67fc0b542d26c04bf14af0f",
+  "documents": 600,
+  "vectors": 1246,
+  "dimension": 384,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_device": "cpu",
+  "model_max_seq_length": 256,
+  "chunks_exceeding_model_limit": 736,
+  "distance_metric": "cosine",
+  "collection": "cityguide",
+  "index_path": "data\\chroma",
+  "index_size_bytes": 15873306,
+  "embedding_seconds": 28.12973730000067,
+  "index_build_seconds": 1.4348964000000706,
+  "python": "3.13.13",
+  "package_versions": {
+    "chromadb": "1.5.9",
+    "sentence-transformers": "5.2.3",
+    "torch": "2.9.1+cpu",
+    "transformers": "4.57.6"
+  },
+  "ef_search_selected": 20,
+  "trials": [
+    {
+      "ef_search": 20,
+      "queries": 20,
+      "hits_at_5": 19,
+      "hits_at_10": 19,
+      "recall_at_5": 0.95,
+      "recall_at_10": 0.95,
+      "query_seconds_total": 0.012652100000195787
+    },
+    {
+      "ef_search": 50,
+      "queries": 20,
+      "hits_at_5": 19,
+      "hits_at_10": 19,
+      "recall_at_5": 0.95,
+      "recall_at_10": 0.95,
+      "query_seconds_total": 0.012194700000691228
+    },
+    {
+      "ef_search": 100,
+      "queries": 20,
+      "hits_at_5": 19,
+      "hits_at_10": 19,
+      "recall_at_5": 0.95,
+      "recall_at_10": 0.95,
+      "query_seconds_total": 0.011608100000557897
+    }
+  ],
+  "final": {
+    "queries": 20,
+    "hits_at_5": 19,
+    "hits_at_10": 19,
+    "recall_at_5": 0.95,
+    "recall_at_10": 0.95,
+    "query_seconds_total": 0.011646099999779835
+  }
+}
