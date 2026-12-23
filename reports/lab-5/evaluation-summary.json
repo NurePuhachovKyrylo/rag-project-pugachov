@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "model": "qwen2.5:3b",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "chunk_count": 1246,
+    "corpus_sha256": "f3a4082ce163a862d5c8972db26d437b62f4916251a6bba5f846a432c3e359c4",
+    "rrf_k": 60,
+    "context_k": 5,
+    "gold_sha256": "c242085392a0a7225bbe116f74f24e00cababf62acf6ced25a45d0d8ec252645",
+    "plan_sha256": "1bffacf2329839801542bcb8a9ab1a3ad68b7d508e0adb82652de11d9e292e7b",
+    "evaluator_sha256": "ddb880fe286d622f3fece51a83d5043d401b79040f38a77ed4138ca9da2784ec",
+    "rag_sha256": "7d4eb12df69d0aab4319726ef8f7b37109e9ac9175cc8d5dc08ecf915a9f78b8",
+    "vector_index_sha256": "9f9a34c0c4705229769fca083b00edb736a6cb49c9dc01028517517831d17666",
+    "config_sha256": "bd7a8093f8ae221378099eafbfbc98d5388e5aec298bbdfbcfaa48a11f6efac3"
+  },
+  "metrics": {
+    "n": 30,
+    "positive_n": 26,
+    "negative_n": 4,
+    "retrieval": {
+      "dense": {
+        "macro_recall_at_5": 0.9230769230769231,
+        "full_coverage": {
+          "n": 23,
+          "d": 26,
+          "fraction": 0.8846153846153846
+        }
+      },
+      "bm25": {
+        "macro_recall_at_5": 0.9615384615384616,
+        "full_coverage": {
+          "n": 24,
+          "d": 26,
+          "fraction": 0.9230769230769231
+        }
+      },
+      "hybrid": {
+        "macro_recall_at_5": 0.9807692307692307,
+        "full_coverage": {
+          "n": 25,
+          "d": 26,
+          "fraction": 0.9615384615384616
+        }
+      }
+    },
+    "by_kind": {
+      "simple": {
+        "n": 20,
+        "macro_hybrid_recall": 1.0,
+        "full_coverage": {
+          "n": 20,
+          "d": 20,
+          "fraction": 1.0
+        },
+        "valid_cited_answer": {
+          "n": 14,
+          "d": 20,
+          "fraction": 0.7
+        },
+        "grounded_keyword_proxy": {
+          "n": 12,
+          "d": 20,
+          "fraction": 0.6
+        }
+      },
+      "complex": {
+        "n": 6,
+        "macro_hybrid_recall": 0.9166666666666666,
+        "full_coverage": {
+          "n": 5,
+          "d": 6,
+          "fraction": 0.8333333333333334
+        },
+        "valid_cited_answer": {
+          "n": 4,
+          "d": 6,
+          "fraction": 0.6666666666666666
+        },
+        "grounded_keyword_proxy": {
+          "n": 4,
+          "d": 6,
+          "fraction": 0.6666666666666666
+        }
+      }
+    },
+    "valid_contract": {
+      "n": 22,
+      "d": 30,
+      "fraction": 0.7333333333333333
+    },
+    "valid_cited_answers_all": {
+      "n": 20,
+      "d": 30,
+      "fraction": 0.6666666666666666
+    },
+    "valid_cited_answers_positive": {
+      "n": 18,
+      "d": 26,
+      "fraction": 0.6923076923076923
+    },
+    "valid_citations_among_answered": {
+      "n": 20,
+      "d": 20,
+      "fraction": 1.0
+    },
+    "valid_negative_refusals": {
+      "n": 2,
+      "d": 4,
+      "fraction": 0.5
+    },
+    "negative_fallbacks_including_invalid": {
+      "n": 2,
+      "d": 4,
+      "fraction": 0.5
+    },
+    "positive_keyword_proxy": {
+      "n": 16,
+      "d": 26,
+      "fraction": 0.6153846153846154
+    },
+    "statuses": {
+      "answered": 20,
+      "invalid_output": 8,
+      "insufficient_context": 2
+    },
+    "retrieval_seconds": 0.751,
+    "generation_seconds": 280.723
+  },
+  "tests": {
+    "behavioral": [
+      {
+        "id": "B01",
+        "type": "MFT",
+        "capability": "Geography",
+        "queries": [
+          "Q04"
+        ],
+        "passed": false,
+        "expected_and_cited": [
+          false
+        ],
+        "directional_change": null,
+        "answers": [
+          {
+            "id": "Q04",
+            "answer": "I cannot answer reliably from the retrieved context.",
+            "status": "invalid_output",
+            "cited": []
+          }
+        ]
+      },
+      {
+        "id": "B02",
+        "type": "MFT",
+        "capability": "Cultural heritage",
+        "queries": [
+          "Q15"
+        ],
+        "passed": true,
+        "expected_and_cited": [
+          true
+        ],
+        "directional_change": null,
+        "answers": [
+          {
+            "id": "Q15",
+            "answer": "The Old Town of Tallinn is a UNESCO World Heritage Site [1].",
+            "status": "answered",
+            "cited": [
+              "simple-11702-0000"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "B03",
+        "type": "INV",
+        "capability": "Paraphrase robustness",
+        "queries": [
+          "Q08",
+          "P01"
+        ],
+        "passed": true,
+        "expected_and_cited": [
+          true,
+          true
+        ],
+        "directional_change": null,
+        "answers": [
+          {
+            "id": "Q08",
+            "answer": "Cologne is on the Rhine River [1].",
+            "status": "answered",
+            "cited": [
+              "simple-2878-0000"
+            ]
+          },
+          {
+            "id": "P01",
+            "answer": "The Rhine River runs through Cologne [1].",
+            "status": "answered",
+            "cited": [
+              "simple-2878-0000"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "B04",
+        "type": "INV",
+        "capability": "Paraphrase robustness",
+        "queries": [
+          "Q16",
+          "P03"
+        ],
+        "passed": true,
+        "expected_and_cited": [
+          true,
+          true
+        ],
+        "directional_change": null,
+        "answers": [
+          {
+            "id": "Q16",
+            "answer": "James Monroe [4]",
+            "status": "answered",
+            "cited": [
+              "simple-12396-0000"
+            ]
+          },
+          {
+            "id": "P03",
+            "answer": "The U.S. president after whom Monrovia was named is James Monroe [1].",
+            "status": "answered",
+            "cited": [
+              "simple-12396-0000"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "B05",
+        "type": "DIR",
+        "capability": "Change city: Warsaw to Cologne",
+        "queries": [
+          "Q10",
+          "P01"
+        ],
+        "passed": false,
+        "expected_and_cited": [
+          false,
+          true
+        ],
+        "directional_change": true,
+        "answers": [
+          {
+            "id": "Q10",
+            "answer": "I cannot answer reliably from the retrieved context.",
+            "status": "invalid_output",
+            "cited": []
+          },
+          {
+            "id": "P01",
+            "answer": "The Rhine River runs through Cologne [1].",
+            "status": "answered",
+            "cited": [
+              "simple-2878-0000"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "B06",
+        "type": "DIR",
+        "capability": "Change city: Colchester to London",
+        "queries": [
+          "Q02",
+          "P02"
+        ],
+        "passed": false,
+        "expected_and_cited": [
+          true,
+          false
+        ],
+        "directional_change": true,
+        "answers": [
+          {
+            "id": "Q02",
+            "answer": "The Roman name of Colchester was Camulodunum [1].",
+            "status": "answered",
+            "cited": [
+              "simple-122-0000"
+            ]
+          },
+          {
+            "id": "P02",
+            "answer": "The Roman name of London was Londinium [1].",
+            "status": "answered",
+            "cited": [
+              "simple-460-0001"
+            ]
+          }
+        ]
+      }
+    ],
+    "metamorphic": [
+      {
+        "id": "M01",
+        "queries": [
+          "Q08",
+          "P01"
+        ],
+        "recall_a": 1.0,
+        "recall_b": 1.0,
+        "recall_equal": true,
+        "recall_abs_delta": 0.0,
+        "both_full_recall": true,
+        "cited_a": [
+          "simple-2878-0000"
+        ],
+        "cited_b": [
+          "simple-2878-0000"
+        ],
+        "citation_intersection": [
+          "simple-2878-0000"
+        ],
+        "jaccard": 1.0,
+        "both_have_citations": true
+      },
+      {
+        "id": "M02",
+        "queries": [
+          "Q06",
+          "P02"
+        ],
+        "recall_a": 1.0,
+        "recall_b": 1.0,
+        "recall_equal": true,
+        "recall_abs_delta": 0.0,
+        "both_full_recall": true,
+        "cited_a": [
+          "simple-460-0001"
+        ],
+        "cited_b": [
+          "simple-460-0001"
+        ],
+        "citation_intersection": [
+          "simple-460-0001"
+        ],
+        "jaccard": 1.0,
+        "both_have_citations": true
+      },
+      {
+        "id": "M03",
+        "queries": [
+          "Q16",
+          "P03"
+        ],
+        "recall_a": 1.0,
+        "recall_b": 1.0,
+        "recall_equal": true,
+        "recall_abs_delta": 0.0,
+        "both_full_recall": true,
+        "cited_a": [
+          "simple-12396-0000"
+        ],
+        "cited_b": [
+          "simple-12396-0000"
+        ],
+        "citation_intersection": [
+          "simple-12396-0000"
+        ],
+        "jaccard": 1.0,
+        "both_have_citations": true
+      }
+    ],
+    "behavior_pass": {
+      "n": 3,
+      "d": 6,
+      "fraction": 0.5
+    },
+    "recall_invariance": {
+      "n": 3,
+      "d": 3,
+      "fraction": 1.0
+    },
+    "full_recall_preserved": {
+      "n": 3,
+      "d": 3,
+      "fraction": 1.0
+    },
+    "citation_overlap_nonempty": {
+      "n": 3,
+      "d": 3,
+      "fraction": 1.0
+    },
+    "jaccard_mean": 1.0,
+    "jaccard_defined_pairs": 3
+  }
+}
